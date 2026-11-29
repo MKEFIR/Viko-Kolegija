@@ -24,6 +24,13 @@
 
   }
 }
+button {	position: relative;}
+button:before {
+	content: '';
+	position: absolute;
+	top: -10px; right: -20px;
+	bottom: -10px; left: -20px;
+}
 
 body{min-height: 100vh; background-color: var(--body-color); color: var(--text-color-1); font-family: "Roboto", sans-serif; overflow-x: unset; accent-color: var(--text-color-2);} 
 /*Podstawowy styl do wszystkiego*/

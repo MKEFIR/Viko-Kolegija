@@ -66,19 +66,20 @@
 
 
 <main class="grid grid-cols-[1fr] grid-rows-[1fr_auto_auto] xl:grid-cols-[5fr_1fr] xl:grid-rows-[1fr]">
-    <content class="grid grid-cols-1 lg:grid-cols-4">
-        <div class="lg:col-span-4
+    <content class="grid grid-cols-1 lg:grid-cols-4 p-2 lg:p-5">
+        <div class="lg:col-span-4 *:p-5
         bg-[url(../images/bg-contacts.png)] dark:bg-[url(../images/bg-contacts_dark.png)] bg-cover bg-no-repeat inset-shadow-[0_0_10px_10px_var(--body-color)] min-h-[30vh] p-5 lg:*:w-[35vw]">
+          <div class="text-[var(--text-color-3)] [&>p]:text-xl [&>p]:font-semibold">
             <p>Get in touch</p>
             <h2>Kontaktai TerraGroup</h2>
             <p>Mūsų pasaulinės komandos yra pasirengusios padėti spręsti įmonių, mokslinius ir regioninius klausimus.<br>Laukiame jūsų atsakymo.</p>
-        </div>
+        </div></div>
 
         <article class="grid lg:col-span-4 grid-cols-[repeat(auto-fit,minmax(min(16rem,100%),1fr))] gap-3 [&>div]:bg-[var(--table-sec)] [&>div]:[&>h3]:border-b-2 [&>div]:[&>h3]:border-b-brand [&>div]:[&>h3]:align-bottom
-        [&>div]:border-2 [&>div]:rounded-xl [&>div]:grid [&>div]:p-2 [&>div]:row-span-4 [&>div]:grid-rows-subgrid [&>div]:[&>h3]:text-center p-3
+        [&>div]:inset-shadow-[0_0_10px_10px_var(--body-color)] [&>div]:rounded-xl [&>div]:grid [&>div]:p-2 [&>div]:row-span-4 [&>div]:grid-rows-subgrid [&>div]:[&>h3]:text-center [&>div]:p-5
         [&>div]:[&>a]:text-[var(--text-color-2)] [&>div]:[&>a]:hover:text-[var(--text-color-1)] [&>div]:[&>a]:w-fit [&>div]:[&>a]:text-[1.1em]">
     <div class="box">
-        <div class="contacts-box-con"></div>
+        <div class="bg-[url(../images/contacts/domain_24dp_04306F_FILL0_wght400_GRAD0_opsz24.svg)] dark:bg-[url(../images/contacts/dark/domain_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] bg-contain bg-center bg-no-repeat size-10 relative top-3 left-3"></div>
         <h3>CORPORATE HEADQUARTERS</h3>
         <p>1 TerraGroup HQ<br>
           London, 454000<br>
@@ -86,20 +87,20 @@
         <a href="#">View on map</a>
     </div>
         <div class="box">
-        <div class="contacts-box-con"></div>
+        <div class="bg-[url(../images/contacts/mail_24dp_04306F_FILL0_wght400_GRAD0_opsz24.svg)] dark:bg-[url(../images/contacts/dark/mail_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] bg-contain bg-center bg-no-repeat size-10 relative top-3 left-3"></div>
         <h3>BUSINESS PARTNERSHIPS</h3>
         <p>Dėl įmonės ir administracinių klausimų susisiekite su mumis adresu:</p>
         <a href="#">info@terragroup.com</a>
     </div>
     <div class="box">
-        <div class="contacts-box-con"></div>
+        <div class="bg-[url(../images/contacts/handshake_24dp_04306F_FILL0_wght400_GRAD0_opsz24.svg)] dark:bg-[url(../images/contacts/dark/handshake_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] bg-contain bg-center bg-no-repeat size-10 relative top-3 left-3"></div>
         <h3>GENERAL INQUIRIES</h3>
         <p>Dėl partnerystės ir investavimo
         galimybių susisiekite:</p>
         <a href="#">partnerships@terragroup.com</a>
     </div>
     <div class="box">
-        <div class="contacts-box-con"></div>
+        <div class="bg-[url(../images/contacts/mic_24dp_04306F_FILL0_wght400_GRAD0_opsz24.svg)] dark:bg-[url(../images/contacts/dark/mic_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] bg-contain bg-center bg-no-repeat size-10 relative top-3 left-3"></div>
         <h3>MEDIA RELATIONS</h3>
         <p>Dėl spaudos klausimų ir žiniasklaidos
         išteklių susisiekite:</p>
@@ -177,7 +178,7 @@
         <textarea id="message" rows="4" class="appearance-none block w-full bg-gray-200 text-gray-700 border border-gray-200 rounded py-3 px-4 leading-tight focus:outline-none focus:bg-gray-100 focus:border-gray-500" placeholder="Rašykite savo mintis čia..." required></textarea>
       </div>
     </div>
-    <div class="flex flex-wrap ml-10 mb-6 gap-3 [&>button]:transition-all [&>button]:duration-300 [&>button]:ease-in-out [&>button]:[&>p]:font-bold [&>button]:[&>p]:text-lg">
+    <div class="flex flex-wrap ml-10 mb-6 gap-5 [&>button]:transition-all [&>button]:duration-300 [&>button]:ease-in-out [&>button]:[&>p]:font-bold [&>button]:[&>p]:text-lg hover:[&>button]:cursor-pointer">
       <button type="submit" class="group flex gap-2 text-[var(--text-color-5)] bg-[var(--text-color-2)] box-border border-2 border-[var(--text-color-2)] hover:bg-[var(--body-color)] hover:text-[var(--text-color-1)] rounded-full focus:ring-4 focus:ring-brand-medium shadow-xs font-xl leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">
         <p>Send</p>
         <span class="size-6 bg-[url(../images/send_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] group-hover:bg-[url(../images/send_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg)]

@@ -65,14 +65,14 @@
  <!-- Navigacija -->
 
 <main class="grid grid-cols-[1fr] grid-rows-[1fr_auto_auto] xl:grid-cols-[5fr_1fr] xl:grid-rows-[1fr]">
-    <content>
+    <content class="p-2 lg:p-5">
       <h2 id="central">Anketa</h2>
 
 <form action="Anketa.html" method="post" class=" divide-y-1 divide-[var(--text-color-2)] [&>h3]:border-0 [&>h3]:my-2
-  w-full p-5 lg:col-span-3 [&>div]:[&>div]:[&>input]:bg-[var(--color-forms)] [&>div]:[&>div]:[&>input]:text-[var(--text-color-1)] [&>div]:[&>div]:[&>input]:px-4 [&>div]:[&>div]:[&>input]:py-3 [&>div]:[&>div]:[&>input]:w-full
-  [&>div]:[&>div]:[&>textarea]:bg-[var(--color-forms)] [&>div]:[&>div]:[&>textarea]:text-[var(--text-forms)] [&>div]:[&>div]:*:block [&>div]:[&>div]:[&>label]:uppercase [&>div]:[&>div]:[&>label]:text-xs [&>div]:[&>div]:[&>label]:font-bold [&>div]:[&>div]:[&>label]:tracking-wide
+  w-full p-5 lg:col-span-3 [&>div]:[&>div]:[&>input]:bg-[var(--color-forms)] [&>div]:[&>div]:[&>input]:text-[var(--text-color-1)] [&>div]:[&>div]:[&>input]:p-3 [&>div]:[&>div]:[&>textarea]:p-3 [&>div]:[&>div]:[&>select]:p-3 [&>div]:[&>div]:[&>input]:w-full
+  [&>div]:[&>div]:[&>textarea]:bg-[var(--color-forms)] [&>div]:[&>div]:[&>textarea]:text-[var(--text-color-1)] [&>div]:[&>div]:*:block [&>div]:[&>div]:[&>label]:uppercase [&>div]:[&>div]:[&>label]:text-xs [&>div]:[&>div]:[&>label]:font-bold [&>div]:[&>div]:[&>label]:tracking-wide
   [&>div]:[&>div]:[&>input]:border [&>div]:[&>div]:[&>input]:border-[var(--text-forms)] [&>div]:[&>div]:[&>input]:appearance-none [&>div]:[&>div]:[&>input]:leading-tight [&>div]:[&>div]:[&>input]:rounded [&>div]:[&>div]:[&>label]:text-[var(--text-color-2)] [&>div]:[&>div]:[&>label]:mb-2
-  [&>div]:[&>div]:[&>select]:border [&>div]:[&>div]:[&>select]:border-[var(--text-forms)] [&>div]:[&>div]:[&>select]:appearance-none [&>div]:[&>div]:[&>select]:leading-tight [&>div]:[&>div]:[&>select]:rounded [&>div]:[&>div]:[&>select]:text-[var(--text-forms)] [&>div]:[&>div]:[&>select]:px-4 [&>div]:[&>div]:[&>select]:py-3 [&>div]:[&>div]:[&>select]:w-full">
+  [&>div]:[&>div]:[&>select]:border [&>div]:[&>div]:[&>select]:border-[var(--text-forms)] [&>div]:[&>div]:[&>select]:appearance-none [&>div]:[&>div]:[&>select]:leading-tight [&>div]:[&>div]:[&>select]:rounded [&>div]:[&>div]:[&>select]:text-[var(--text-forms)] [&>div]:[&>div]:[&>select]:w-full">
   <h3>Personal information</h3>
   <div class="flex flex-wrap -mx-3 [&>div]:w-full [&>div]:md:w-1/2 [&>div]:p-3">
         <div>
@@ -89,9 +89,9 @@
         </div>
           <div>
           <label for="sex">Sex</label>
-            <div>
-                <input type="radio" id="sex" name="sex" value="vyr"> Vyr.
-                <input type="radio" id="sex" name="sex" value="mot"> Mot.
+            <div class="space-x-2">
+                <input type="radio" id="sex" name="sex" value="vyr"><label>Vyr.</label>
+                <input type="radio" id="sex" name="sex" value="mot"><label>Mot.</label>
             </div>  
           </div> 
         </div>
@@ -116,8 +116,8 @@
       </div>
   </div>
       <h3>Position and department</h3>
-  <div class="flex flex-wrap -mx-3 [&>div]:w-full [&>div]:lg:w-1/3 [&>div]:p-3">
-      <div>
+  <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 -mx-3 [&>div]:w-full [&>div]:p-3">
+      <div class="lg:w-2/5">
         <label for="position">Positions you are applying for</label>    
        <select id="position" name="position" required="required" >
             <option value="" disabled selected>Pasirinkite pareigas</option>
@@ -131,7 +131,7 @@
             <option value="other">Kita / Neįtraukta į sąrašą pareigos</option>
         </select>
       </div>
-      <div class="[&>div]:space-x-3 content-center">
+      <div class="[&>div]:space-x-3 content-center lg:w-1/5">
         <label for="department">Preferred department</label>
             <div class="flex flex-cols">    
               <input type="radio" id="department" name="department" value="1"><label>Research and development</label><br>
@@ -141,13 +141,13 @@
               <input type="radio" id="department" name="department" value="5"><label>Company administration</label>
             </div>   
       </div>
-      <div>
+      <div class="lg:w-2/5">
         <label for="workplace">Preferred workplace</label>    
           <input id="workplace" type="text" placeholder="Country, city, region">
       </div>
   </div>
   <h3>Qualification</h3>
-  <div class="flex flex-wrap -mx-3 [&>div]:w-full [&>div]:md:w-1/2 [&>div]:p-3">
+  <div class="flex flex-wrap -mx-3 [&>div]:w-full [&>div]:md:w-1/2 [&>div]:p-3 [&>div]:*:w-full">
       <div class="[&>div]:space-x-3">
         <label for="Kvalifikacija">Relevant experience</label>   
         <div >
@@ -159,7 +159,7 @@
       </div>
       <div>
         <label for="add-info">Skills and qualifications</label>
-        <input type="text" id="add-info" name="add-info" required placeholder="...">
+        <textarea id="skills" name="skills" rows="3" required placeholder="..."></textarea>
       </div>
   </div>
     <h3>Additional information</h3>
@@ -192,7 +192,7 @@
       <label for="checkbox-3" class="ms-2 text-sm font-medium text-heading select-none">I acknowledge the applicant privacy notice and consent to the processing of my application.</label>
   </div></div>
   <span>
-    <div class="flex flex-wrap ml-10 mb-6 gap-3 [&>button]:transition-all [&>button]:duration-300 [&>button]:ease-in-out [&>button]:[&>p]:font-bold [&>button]:[&>p]:text-lg hover:[&>button]:cursor-pointer">
+    <div class="flex flex-wrap ml-10 mb-6 gap-5 [&>button]:transition-all [&>button]:duration-300 [&>button]:ease-in-out [&>button]:[&>p]:font-bold [&>button]:[&>p]:text-lg hover:[&>button]:cursor-pointer">
       <button type="submit" class="group flex gap-2 text-[var(--text-color-5)] bg-[var(--text-color-2)] box-border border-2 border-[var(--text-color-2)] hover:bg-[var(--body-color)] hover:text-[var(--text-color-1)] rounded-full focus:ring-4 focus:ring-brand-medium shadow-xs font-xl leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">
         <p>Send</p>
         <span class="size-6 bg-[url(../images/send_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] group-hover:bg-[url(../images/send_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg)]

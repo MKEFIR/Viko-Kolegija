@@ -67,11 +67,11 @@
  <!-- Navigacija -->
 
 <main class="grid grid-cols-[1fr] grid-rows-[1fr_auto_auto] xl:grid-cols-[5fr_1fr] xl:grid-rows-[1fr]">
-    <content>
+    <content class="p-2 lg:p-5">
         <h2 id="central" class="text-2xl pt-5 rounded-lg">Galerija</h2>
         
         <div class="grid grid-cols-[repeat(auto-fit,minmax(15rem,1fr))] lg:grid-cols-[repeat(auto-fit,minmax(20rem,1fr))] gap-[clamp(1rem,calc(2vw+1rem),5rem)] p-10 perspective-[300px]
-        [&>div]:relative [&>div]:transition [&>div]:duration-300 [&>div]:ease-in-out [&>div]:hover:translate-z-2
+        [&>div]:relative [&>div]:transition [&>div]:duration-500 [&>div]:ease-in-out [&>div]:hover:translate-z-[2.5px] md:[&>div]:hover:translate-z-[5px] lg:[&>div]:hover:translate-z-[7.5px] 2xl:[&>div]:hover:translate-z-[10px]
         [&>div]:[&>img]:aspect-[4 / 3] [&>div]:[&>img]:w-full [&>div]:[&>img]:rounded-lg [&>div]:[&>img]:object-cover
         [&>div]:[&>div]:[&>h3]:py-2 [&>div]:[&>div]:[&>h3]:text-[1.1rem] [&>div]:[&>div]:[&>h3]:font-bold [&>div]:[&>div]:[&>h3]:text-[var(--text-color-2)]
         [&>div]:[&>div]:[&>p]:text-[0.9rem] [&>div]:[&>div]:[&>p]:font-light [&>div]:[&>div]:[&>p]:text-fg">
