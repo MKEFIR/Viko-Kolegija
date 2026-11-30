@@ -33,7 +33,7 @@
 
 --color-a: rgb(133, 169, 223);
 --color-b: #2C4883;
---table-sec: #F3F8FD;
+--table-sec: #dee0e3;
 --border: white;
 --send: url(../images/send_24dp_2C4883_FILL0_wght400_GRAD0_opsz24.svg);
 --reset: url(../images/restart_alt_24dp_2C4883_FILL0_wght400_GRAD0_opsz24.svg);
@@ -46,22 +46,6 @@
 --x-icon: url(../images/SM/logo-black.png);
 --x-icon-hover: url(../images/SM/logo-white.png);
 --lin-icon: url(../images/SM/linkedin.png);
-
---con-domain: url(../images/contacts/domain_24dp_04306F_FILL0_wght400_GRAD0_opsz24.svg);
---con-mail: url(../images/contacts/mail_24dp_04306F_FILL0_wght400_GRAD0_opsz24.svg);
---con-handshake: url(../images/contacts/handshake_24dp_04306F_FILL0_wght400_GRAD0_opsz24.svg);
---con-mic: url(../images/contacts/mic_24dp_04306F_FILL0_wght400_GRAD0_opsz24.svg);
---con-location: url(../images/contacts/location_on_24dp_04306F_FILL0_wght400_GRAD0_opsz24.svg);
---con-public: url(../images/contacts/public_24dp_04306F_FILL0_wght400_GRAD0_opsz24.svg);
---con-schedule: url(../images/contacts/schedule_24dp_04306F_FILL0_wght400_GRAD0_opsz24.svg);
-
---labs-logo: url(../images/TGLabs_logo_transparent.webp);
---about: url(../images/categories/person_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg);
---gallery: url(../images/categories/image_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg);
---contacts: url(../images/categories/contacts_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg);
---labs: url(../images/categories/labs_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg);
---forms: url(../images/categories/grading_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg);
---pin: url(../images/location_on_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg);
 }@media (prefers-color-scheme: dark){
 :root {/*Góra*/
 --nav-bar-color: #05111B;
@@ -112,22 +96,6 @@
 --x-icon: url(../images/SM/logo-white.png);
 --x-icon-hover: url(../images/SM/logo-black.png);
 --lin-icon: url(../images/SM/linkedin-white.png);
-
---con-domain: url(../images/contacts/dark/domain_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
---con-mail: url(../images/contacts/dark/mail_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
---con-handshake: url(../images/contacts/dark/handshake_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
---con-mic: url(../images/contacts/dark/mic_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
---con-location: url(../images/contacts/dark/location_on_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
---con-public: url(../images/contacts/dark/public_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
---con-schedule: url(../images/contacts/dark/schedule_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
-
---labs-logo: url(../images/TGLabs_logo_transparent_dark.png);
---about: url(../images/categories/dark/person_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
---gallery: url(../images/categories/dark/image_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
---contacts: url(../images/categories/dark/contacts_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
---labs: url(../images/categories/dark/labs_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
---forms: url(../images/categories/dark/grading_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
---pin: url(../images/location_on_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
 }}
 
 

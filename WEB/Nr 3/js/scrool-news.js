@@ -1,5 +1,5 @@
 
-  document.querySelectorAll('[data-drag-scroll]').forEach((el) => {
+  document.querySelectorAll('[drag-scroll]').forEach((el) => {
     let down = false, startX = 0, startScroll = 0, moved = false;
 
     el.addEventListener('pointerdown', (e) => {
