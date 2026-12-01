@@ -12,38 +12,47 @@ struct menuItemType {
     double menuPrice;
 };
 
-void getData ();
-void showMenu ();
+void getData(vector<menuItemType>& menu);
+void showMenu(const vector<menuItemType>& menu);
 void printCheck ();
 
 
 int main() {
-    int cont=0;
-    menuItemType uzs[max_ilosc];
-    vector<int> menuList;
+    vector<menuItemType> menu;
+    menuItemType type;
 
-getData();
-
-do {
+    getData(menu);
+    showMenu(menu);
 
 
-}while (cont!=0);
-    
-    printCheck();
 return 0;
 }
 
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
-void getData () {
-        ifstream fin("meniu.txt");
-        if (!fin.is_open()) {
-            cout << "Nepavyko atidaryti failo.\n";
-            perror("Reason");
-            return;
-        }
-    cout<<"Meniu";
-
+void getData(vector<menuItemType>& menu) {
+    ifstream fin("meniu.txt");
+    if (!fin.is_open()) {
+        cout << "Nepavyko atidaryti failo.\n";
+        perror("Reason");
+        return;
     }
+
+    menuItemType type;
+    while (getline(fin, type.menuItem, ',') && fin >> type.menuPrice) {
+        fin >> ws;
+        menu.push_back(type);
+    }
+}
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+void showMenu(const vector<menuItemType>& menu) {
+
+
+    cout << fixed << setprecision(2);
+    for (const menuItemType& type : menu)
+        cout << type.menuItem << " " << type.menuPrice << endl;
+
+}
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 void printCheck (){
             ofstream fout("receipt.txt");

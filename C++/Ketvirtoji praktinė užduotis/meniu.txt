@@ -1,4 +1,3 @@
-Patiekalo pavadinimas,Kaina (EUR)
 Kiaušinienė,1.60
 Kiaulienos šoninė su keptu kiaušiniu,2.69
 Omletas su sūriu ir žolelėmis,2.35
