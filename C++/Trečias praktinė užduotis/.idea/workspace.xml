@@ -28,7 +28,6 @@
   <component name="ChangeListManager">
     <list default="true" id="79d20e63-7dbd-4646-8885-72881ea5d48b" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main.exe" beforeDir="false" afterPath="$PROJECT_DIR$/main.exe" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -173,8 +172,8 @@
       </method>
     </configuration>
     <list>
-      <item itemvalue="C/C++ File.main.cpp" />
       <item itemvalue="CMake Application.Treias_praktin_uduotis" />
+      <item itemvalue="C/C++ File.main.cpp" />
     </list>
   </component>
   <component name="SelectedDebugProfileService">{

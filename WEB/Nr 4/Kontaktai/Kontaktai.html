@@ -7,6 +7,19 @@
   <link rel="stylesheet" type="text/css" href="../css/root.css">
   <link rel="stylesheet" type="text/css" href="../css/style.css">
   <link href="./../css/output.css" rel="stylesheet">
+   <script type="module">
+    import { Check_Name, Check_Surname, Check_Phone, Check_Email } from '../js/forms.js';
+    const firstNameInput = document.getElementById('first-name');
+    const lastNameInput = document.getElementById('last-name');
+    const phoneInput = document.getElementById('phone');
+    const emailInput = document.getElementById('email');
+
+    firstNameInput.addEventListener('input', Check_Name);
+    lastNameInput.addEventListener('input', Check_Surname);
+    phoneInput.addEventListener('input', Check_Phone);
+    emailInput.addEventListener('input', Check_Email);
+    import { dragScroll } from '../js/dragscroll.js';
+   </script>
   <style>@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');</style>
 </head>
 <body>
@@ -152,7 +165,7 @@
     <div class="w-full md:w-1/2 p-3">
       <label class="block uppercase tracking-wide text-[var(--text-color-2)] text-xs font-bold mb-2" for="first-name">First Name</label>
       <input class="appearance-none block w-full bg-gray-200 text-gray-700 border border-gray-200 rounded py-3 px-4 leading-tight focus:outline-none focus:bg-gray-100 focus:border-gray-500" id="first-name" type="text" placeholder="Vardas" required>
-      <div id="feedback-name"></div>
+      <div class="pt-1" id="feedback-name"></div>
     </div>
       <div class="w-full md:w-1/2 p-3">
         <label class="block uppercase tracking-wide text-[var(--text-color-2)] text-xs font-bold mb-2" for="last-name">Last Name</label>
@@ -161,7 +174,7 @@
       </div>
     <div class="w-full md:w-1/2 p-3">
       <label class="block uppercase tracking-wide text-[var(--text-color-2)] text-xs font-bold mb-2" for="phone">Phone</label>
-      <input class="appearance-none block w-full bg-gray-200 text-gray-700 border border-gray-200 rounded py-3 px-4 leading-tight focus:outline-none focus:bg-gray-100 focus:border-gray-500" id="phone" type="tel" placeholder="Telefonas" required>
+      <input class="appearance-none block w-full bg-gray-200 text-gray-700 border border-gray-200 rounded py-3 px-4 leading-tight focus:outline-none focus:bg-gray-100 focus:border-gray-500" id="phone" type="number" placeholder="Telefonas" required>
       <div id="feedback-phone"></div>
     </div>
       <div class="w-full md:w-1/2 p-3">
