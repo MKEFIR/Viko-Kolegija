@@ -1,0 +1,154 @@
+@import "tailwindcss"; @import "root.css";
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  body {
+    @apply bg-body font-sans text-fg;
+    &:has(:popover-open) {
+      overflow: hidden;
+      & > :not(header) {
+        filter: blur(var(--blur-sm));
+        pointer-events: none;
+        user-select: none;
+      }
+    }
+  }
+  body > * {
+    transition: filter 0.3s ease-in-out;
+  }
+
+  input {
+    @apply appearance-none block w-full bg-gray-200 text-gray-700 border border-gray-200 rounded py-3 px-4 leading-tight focus:outline-none focus:bg-gray-100 focus:border-gray-500;
+
+  }
+}
+button {	position: relative;}
+button:before {
+	content: '';
+	position: absolute;
+	top: -10px; right: -20px;
+	bottom: -10px; left: -20px;
+}
+
+body{min-height: 100vh; background-color: var(--body-color); color: var(--text-color-1); font-family: "Roboto", sans-serif; overflow-x: unset; accent-color: var(--text-color-2);} 
+/*Podstawowy styl do wszystkiego*/
+body::after{
+   position: absolute;
+   width: 0;
+   height: 0;
+   overflow: hidden;
+   z-index: -1;
+   content: url(../images/facebook-color.png);
+   content: url(../images/instagram-color.png);
+   content: url(../images/logo-white.png);
+   content: url(../images/linkedin-color.png);
+
+}
+.menu-btn::before { content: "☰"; }
+nav:has(#pod-nav:popover-open) .menu-btn::before { content: "⨉"; }
+#pod-nav:popover-open {background-color: var(--body-color);}
+
+h2, h3, h4 {
+    color: var(--color-b);
+    font-weight: bolder;
+} h2{font-size: 2rem;}
+  h3{font-size: 1.5rem;}
+  h4{font-size: 1.1rem;}
+
+@layer components {
+.news-scroller {
+background: linear-gradient(to right, var(--body-color) 15px, transparent) 0 0 / 50px 100%,
+	            radial-gradient(at left, var(--shadow), transparent 70%) 0 0 / 15px 100%,
+	            linear-gradient(to left, var(--body-color) 15px, transparent) right / 50px 100%,
+	            radial-gradient(at right, var(--shadow), transparent 70%) right / 15px 100%;
+	background-repeat: no-repeat;
+	background-attachment: local, scroll, local, scroll;
+
+.category-box:nth-child(2) {background-image: var(--about);}
+.category-box:nth-child(3) {background-image: var(--gallery);}
+.category-box:nth-child(4) {background-image: var(--contacts);}
+.category-box:nth-child(5) {background-image: var(--labs);}
+.category-box:nth-child(6) {background-image: var(--forms);}
+}
+}
+@layer base {
+  a  { @apply transition-colors duration-300 ease-in-out; }
+  body  { @apply bg-[var(--body-color)] has-[:popover-open]:[&_main]:blur-sm  has-[:popover-open]:overflow-hidden has-[:popover-open]:[&>:not(header)]:pointer-events-none has-[:popover-open]:[&>:not(header)]:select-none transition-all duration-300 ease-in-out; }
+}
+
+@layer components {
+#central {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 5rem;
+    padding-top: 1.5rem;
+    background-image: var(--background);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 50px;
+    box-shadow: 0 0 10px 10px var(--body-color) inset;
+}
+#fb, #fb_w {
+height: 3rem;
+width: 3rem;
+background-image: var(--fb-icon);
+background-repeat: no-repeat;
+background-size: cover;
+}#fb_w {background-image: url(../images/SM/facebook-white.png);}
+#fb:hover,#fb_w:hover  {
+background-image: url(../images/SM/facebook-color.png);}
+
+#in, #in_w {
+height: 3rem;
+width: 3rem;
+background-image: var(--in-icon);
+background-repeat: no-repeat;
+background-size: cover;
+}#in_w {background-image: url(../images/SM/instagram-white.png);}
+#in:hover,#in_w:hover   {
+background-image: url(../images/SM/instagram-color.png);}
+
+#x, #x_w {
+height: 3rem;
+width: 3rem;
+background-image: var(--x-icon);
+background-repeat: no-repeat;
+background-size: cover;
+}#x_w {background-image: url(../images/SM/logo-white.png);}
+#x:hover   {background-image: var(--x-icon-hover);}
+#x_w:hover {background-image: url(../images/SM/logo-black.png);}
+
+#lin, #lin_w {
+height: 3rem;
+width: 3rem;
+background-image: var(--lin-icon);
+background-repeat: no-repeat;
+background-size: cover;
+}#lin_w {background-image: url(../images/SM/linkedin-white.png);}
+#lin:hover,#lin_w:hover  {
+background-image: url(../images/SM/linkedin-color.png);}
+}
+
+
+
+
+
+
+
+
+
+
+@keyframes slide-out {
+    to {
+        translate: -100vw;
+    }
+}
+@keyframes slide-in {
+    from {
+        translate: 100vw;
+    }
+}
