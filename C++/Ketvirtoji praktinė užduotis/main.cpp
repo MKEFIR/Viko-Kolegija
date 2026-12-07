@@ -3,6 +3,7 @@
 #include <string>
 #include <iomanip>
 #include <vector>
+#include <cstdlib>
 
 using namespace std;
 
@@ -19,7 +20,9 @@ struct orderItemCount {
 void getData(vector<menuItemType>& menu) ;
 void showMenu(const vector<menuItemType>& menu);
 void getOrder(vector<orderItemCount>& order, const vector<menuItemType>& menu);
+void clearScreen();
 void showOrder(const vector<orderItemCount>& order);
+void printOrder(const vector<orderItemCount>& order);
 void printCheck (const vector<orderItemCount>& order);
 
 
@@ -35,21 +38,9 @@ int main() {
     showMenu(menu);
     cout<<endl;
     getOrder(order, menu);
-        cout <<"Ar notite dar uzsakity pas mus?"<< endl;
-        cout <<"1 - Taip\n0 - Ne"<< endl;
-        cin >> meniu;
-        if (meniu == 1) {
-            goto again;
-        } else if (meniu == 0) {
-            showOrder(order);
+            printOrder(order);
             printCheck(order);
-        }else {
-            cout <<"Blogia komanda"<<endl;
-        }
-
-cout <<"\n  Aciu kad naudojates musu paslaugus"<<endl; return 1;
-
-return 0;
+cout <<"\n  Aciu kad naudojates musu paslaugus"<<endl; return 0;
 }
 
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
@@ -92,7 +83,8 @@ int i=0;
 void getOrder(vector<orderItemCount>& order, const vector<menuItemType>& menu) {
     int choice, m, n;
     while (true) {
-
+        showOrder(order);
+        cout<<endl;
         cout << "\n1 - Uzsakyti";
         cout << "\n2 - Pasalinti";
         cout << "\n0 - Baigti\n";
@@ -144,14 +136,44 @@ void getOrder(vector<orderItemCount>& order, const vector<menuItemType>& menu) {
                 }
                 cout << "\n1 - "<<(int)order.size()<<" pasalinti\n";
                 cin >> choice;
+                if (choice < 1 || choice > (int)order.size()) {
+                    cout << "Blogas pasirinkimas\n";
+                    continue;
+                }
                 order.erase(order.begin() + choice -1);
                 cout<<"\nPasalintas\n";
             }else {cout<<"Uzsakymas yra tuscias\n";}
         }
+        clearScreen();
+        showMenu(menu);
+        cout<<endl;
     }
 }
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+void clearScreen() {
+    cout << string(50, '\n');
+}
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 void showOrder(const vector<orderItemCount>& order) {
+    size_t l = 0;
+    for (const orderItemCount& o : order)
+        if (o.orderItem.length() > l)
+            l = o.orderItem.length();
+    if (!order.empty()) {
+        cout<<"Kiekis | Uzsakymas\n";
+    }
+    double total = 0;
+    cout << fixed << setprecision(2);
+    for (const orderItemCount& o : order){
+        double sum = o.orderCount * o.orderPrice;
+        total += sum;
+        cout << setw(5)<<o.orderCount<<". | "<< o.orderItem;
+        for (int j = 0; j < l-o.orderItem.length(); j++) {cout<<" ";}
+        cout << " | " << sum << endl;
+    }
+}
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+void printOrder(const vector<orderItemCount>& order) {
     size_t l = 0;
     for (const orderItemCount& o : order)
         if (o.orderItem.length() > l)
@@ -166,17 +188,12 @@ void showOrder(const vector<orderItemCount>& order) {
         for (int j = 0; j < l-o.orderItem.length(); j++) {cout<<" ";}
         cout << " | " << sum << endl;
     }
-    double pvm=total*0.21, subtotal=total*0.79;
-    cout<<endl;
-    cout << "  Tarpine suma ";
-    for (int j = 0; j < l-14; j++) {cout<<" ";}
-    cout << subtotal << " EUR" << endl;
-    cout << "  Mokesciai (21%) ";
-    for (int j = 0; j < l-17; j++) {cout<<" ";}
-    cout << pvm<< " EUR" << endl;
-    cout << "  Galutine suma ";
-    for (int j = 0; j < l-15; j++) {cout<<" ";}
-    cout<< total<< " EUR" << endl;
+    double subtotal = total / 1.21;
+    double pvm = total - subtotal;
+    cout << endl;
+    cout << left << setw(l + 10) << "  Tarpine suma"    << right << subtotal << " EUR" << endl;
+    cout << left << setw(l + 10) << "  Mokesciai (21%)" << right << pvm      << " EUR" << endl;
+    cout << left << setw(l + 10) << "  Galutine suma"   << right << total    << " EUR" << endl;
 }
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 void printCheck (const vector<orderItemCount>& order){
@@ -193,7 +210,7 @@ return;
 }
 
     double total = 0;
-    cout << fixed << setprecision(2);
+    fout << fixed << setprecision(2);
     for (const orderItemCount& o : order){
         double sum = o.orderCount * o.orderPrice;
         total += sum;
@@ -201,17 +218,12 @@ return;
         for (int j = 0; j < l-o.orderItem.length(); j++) {fout<<" ";}
         fout << " | " << sum << endl;
     }
-    double pvm=total*0.21, subtotal=total*0.79;
-    fout<<endl;
-    fout << "  Tarpine suma ";
-    for (int j = 0; j < l-14; j++) {fout<<" ";}
-    fout << subtotal << " EUR" << endl;
-    fout << "  Mokesciai (21%) ";
-    for (int j = 0; j < l-17; j++) {fout<<" ";}
-    fout << pvm<< " EUR" << endl;
-    fout << "  Galutine suma ";
-    for (int j = 0; j < l-15; j++) {fout<<" ";}
-    fout<< total<< " EUR" << endl;
+    double subtotal = total / 1.21;
+    double pvm = total - subtotal;
+    fout << endl;
+    fout << left << setw(l + 10) << "  Tarpine suma"    << right << subtotal << " EUR" << endl;
+    fout << left << setw(l + 10) << "  Mokesciai (21%)" << right << pvm      << " EUR" << endl;
+    fout << left << setw(l + 10) << "  Galutine suma"   << right << total    << " EUR" << endl;
 
 cout << "Failas issaugotas i receipt.txt\n";
 }

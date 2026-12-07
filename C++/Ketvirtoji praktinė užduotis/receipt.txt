@@ -1,0 +1,5 @@
+  1. | Kiausiniene | 1.60
+
+  Tarpine suma       1.32 EUR
+  Mokesciai (21%)    0.28 EUR
+  Galutine suma      1.60 EUR
