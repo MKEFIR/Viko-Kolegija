@@ -3,11 +3,11 @@ function Check_Name () {
     var userName = document. getElementById('first-name');
     var name = userName.value;
     if (name === "") { 
-    msg.textContent = 'Write your name.';
+    msg.innerHTML= 'Write your name.';
     } else if (name.match(/\d/)) {
-    msg.textContent = "Name cannot contain numbers.";
+    msg.innerHTML = "Name cannot contain numbers.";
     } else {
-    msg.textContent = "";
+    msg.innerHTML= "";
     }
 }
 function Check_Surname () {
@@ -15,11 +15,11 @@ function Check_Surname () {
     var userSurname = document. getElementById('last-name');
     var surname = userSurname.value;
     if (surname === "") { 
-    msg.textContent = 'Write your surname.';
+    msg.innerHTML = 'Write your surname.';
     } else if (surname.match(/\d/)) {
-    msg.textContent = "Surname cannot contain numbers.";
+    msg.innerHTML = "Surname cannot contain numbers.";
     } else {
-    msg.textContent = "";
+    msg.innerHTML = "";
     }  
 }
 function Check_Phone () {
@@ -27,27 +27,42 @@ function Check_Phone () {
     var userPhone = document. getElementById('phone');
     var phone = userPhone.value;
     if (phone === "") { 
-    msg.textContent = 'Write phone number.';
+    msg.innerHTML = 'Write phone number.';
     } else if (phone.match(/\D/)) {
-    msg.textContent = "Can't be letters in phone number.";
+    msg.innerHTML = "Can't be letters in phone number.";
     } else {
-    msg.textContent = "";
+    msg.innerHTML = "";
     }  
-}
+}/*
 function Check_Email () {
     var msg = document. getElementById('feedback-email');
     var userEmail = document. getElementById('email');
     var email = userEmail.value;
     if (email === "") { 
-    msg.textContent = 'Write email address.';
+    msg.innerHTML= 'Write email address.';
     const emailPattern = /^\S+@\S+\.\S+$/;
     } else if (email.match(emailPattern)) {
-    msg.textContent = "Write a valid email address.";
+    msg.innerHTML = "Write a valid email address.";
     } else {
-    msg.textContent = "";
+    msg.innerHTML= "";
     }  
-}
+}*/
+function Check_Email () {
+    var msg = document. getElementById('feedback-email');
+    var userEmail = document. getElementById('email');
+    var email = userEmail.value;
+    try {
+        if (email === "") {throw "Write email address.";}
+        if (email.match(/^[^\s@]+@{2,}[^\s@]+\.[a-zA-Z]{2,3}$/i)) {throw "<span>@</span> can be only one";}
+       // if (email.match(/^[^\s@]+@[^\s@]+\.[a-zA-Z]{4,}$/i)) {throw "Write a valid email address.";}
+        if (email.match(/^[^\s@]+@[^\s@]+\.[a-zA-Z]{4,}$/i)) {throw "example@terragroup.<span>Error</span> Should contain 2-3 characters.";}
+        if (email.match(/^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,3}$/i)) {throw "";}
+    }
+    catch (error) {
+    msg.innerHTML = error; 
+    }
 
+}
 
 
 var elname = document.getElementById('first-name');
@@ -58,5 +73,3 @@ var elphone = document.getElementById('phone');
 elphone.onblur = Check_Phone;
 var elemail = document.getElementById('email');
 elemail.onblur = Check_Email;
-
-

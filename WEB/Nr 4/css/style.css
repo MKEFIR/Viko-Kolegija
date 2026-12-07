@@ -58,6 +58,16 @@ h2, h3, h4 {
   h4{font-size: 1.1rem;}
 
 @layer components {
+  .feedback {
+      padding: 0.25rem 0.5rem 0.25rem 1.5rem;
+      font-size: 0.875rem;  
+
+    span {
+      font-size: 110%;
+      text-decoration: underline;
+      font-weight: bold;
+    } 
+  }
 .news-scroller {
 background: linear-gradient(to right, var(--body-color) 15px, transparent) 0 0 / 50px 100%,
 	            radial-gradient(at left, var(--shadow), transparent 70%) 0 0 / 15px 100%,

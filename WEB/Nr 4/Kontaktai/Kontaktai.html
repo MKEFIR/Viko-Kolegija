@@ -7,19 +7,6 @@
   <link rel="stylesheet" type="text/css" href="../css/root.css">
   <link rel="stylesheet" type="text/css" href="../css/style.css">
   <link href="./../css/output.css" rel="stylesheet">
-   <script type="module">
-    import { Check_Name, Check_Surname, Check_Phone, Check_Email } from '../js/forms.js';
-    const firstNameInput = document.getElementById('first-name');
-    const lastNameInput = document.getElementById('last-name');
-    const phoneInput = document.getElementById('phone');
-    const emailInput = document.getElementById('email');
-
-    firstNameInput.addEventListener('input', Check_Name);
-    lastNameInput.addEventListener('input', Check_Surname);
-    phoneInput.addEventListener('input', Check_Phone);
-    emailInput.addEventListener('input', Check_Email);
-    import { dragScroll } from '../js/dragscroll.js';
-   </script>
   <style>@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');</style>
 </head>
 <body>
@@ -165,22 +152,22 @@
     <div class="w-full md:w-1/2 p-3">
       <label class="block uppercase tracking-wide text-[var(--text-color-2)] text-xs font-bold mb-2" for="first-name">First Name</label>
       <input class="appearance-none block w-full bg-gray-200 text-gray-700 border border-gray-200 rounded py-3 px-4 leading-tight focus:outline-none focus:bg-gray-100 focus:border-gray-500" id="first-name" type="text" placeholder="Vardas" required>
-      <div class="pt-1" id="feedback-name"></div>
+      <div class="pt-1" id="feedback-name" class="feedback"></div>
     </div>
       <div class="w-full md:w-1/2 p-3">
         <label class="block uppercase tracking-wide text-[var(--text-color-2)] text-xs font-bold mb-2" for="last-name">Last Name</label>
         <input class="appearance-none block w-full bg-gray-200 text-gray-700 border border-gray-200 rounded py-3 px-4 leading-tight focus:outline-none focus:bg-gray-100 focus:border-gray-500" id="last-name" type="text" placeholder="Pavarde" required>
-        <div id="feedback-surname"></div>
+        <div id="feedback-surname" class="feedback"></div>
       </div>
     <div class="w-full md:w-1/2 p-3">
       <label class="block uppercase tracking-wide text-[var(--text-color-2)] text-xs font-bold mb-2" for="phone">Phone</label>
       <input class="appearance-none block w-full bg-gray-200 text-gray-700 border border-gray-200 rounded py-3 px-4 leading-tight focus:outline-none focus:bg-gray-100 focus:border-gray-500" id="phone" type="number" placeholder="Telefonas" required>
-      <div id="feedback-phone"></div>
+      <div id="feedback-phone" class="feedback"></div>
     </div>
       <div class="w-full md:w-1/2 p-3">
         <label class="block uppercase tracking-wide text-[var(--text-color-2)] text-xs font-bold mb-2" for="email">Email</label>
         <input class="appearance-none block w-full bg-gray-200 text-gray-700 border border-gray-200 rounded py-3 px-4 leading-tight focus:outline-none focus:bg-gray-100 focus:border-gray-500" id="email" type="email" placeholder="Email" required>
-        <div id="feedback-email"></div>
+        <div id="feedback-email" class="feedback"></div>
       </div>
   </div>
     <div class="flex flex-wrap -mx-3 mb-6">
@@ -196,12 +183,12 @@
       </div>
     </div>
     <div class="flex flex-wrap ml-10 mb-6 gap-5 [&>button]:transition-all [&>button]:duration-300 [&>button]:ease-in-out [&>button]:[&>p]:font-bold [&>button]:[&>p]:text-lg hover:[&>button]:cursor-pointer">
-      <button type="submit" class="group flex gap-2 text-[var(--text-color-5)] bg-[var(--text-color-2)] box-border border-2 border-[var(--text-color-2)] hover:bg-[var(--body-color)] hover:text-[var(--text-color-1)] rounded-full focus:ring-4 focus:ring-brand-medium shadow-xs font-xl leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">
+      <button type="submit" class="group flex gap-2 text-[var(--text-color-5)] bg-[var(--text-color-2)] box-border border-2 border-[var(--text-color-2)] hover:bg-[var(--body-color)] hover:text-[var(--text-color-1)] rounded-full shadow-xs font-xl leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">
         <p>Send</p>
         <span class="size-6 bg-[url(../images/send_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] group-hover:bg-[url(../images/send_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg)]
                              dark:bg-[url(../images/send_24dp_05111B_FILL0_wght400_GRAD0_opsz24.svg)] group-hover:dark:bg-[url(../images/send_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] bg-contain bg-center bg-no-repeat"></span>
       </button>
-      <button type="reset" class="group flex gap-2 text-[var(--text-color-5)] bg-[var(--text-color-2)] box-border border-2 border-[var(--text-color-2)] hover:bg-[var(--body-color)] hover:text-[var(--text-color-1)] rounded-full focus:ring-4 focus:ring-brand-medium shadow-xs font-xl leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">
+      <button type="reset" class="group flex gap-2 text-[var(--text-color-5)] bg-[var(--text-color-2)] box-border border-2 border-[var(--text-color-2)] hover:bg-[var(--body-color)] hover:text-[var(--text-color-1)] rounded-full shadow-xs font-xl leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">
         <p>Reset</p>
         <span class="size-6 bg-[url(../images/restart_alt_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] group-hover:bg-[url(../images/restart_alt_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg)]
                              dark:bg-[url(../images/restart_alt_24dp_05111B_FILL0_wght400_GRAD0_opsz24.svg)] group-hover:dark:bg-[url(../images/restart_alt_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] bg-contain bg-center bg-no-repeat"></span>
@@ -227,7 +214,7 @@
 
    <div class="news m-5">
     <h2 class="text-[#2C4883] dark:text-[#85a9df] text-xl font-bold border-b-2 border-b-brand w-min sm:w-fit">LATEST NEWS & ANNOUNCEMENTS</h2>
-   <div drag-scroll class="news-scroller w-[80vw]  [&>div]:w-[80vw] cursor-grab active:cursor-grabbing [&>div]:*:select-none
+   <div data-drag-scroll class="news-scroller w-[80vw]  [&>div]:w-[80vw] cursor-grab active:cursor-grabbing [&>div]:*:select-none
    flex gap-[2vw] p-3 mx-auto *:p-5 [&>div]:border-3 [&>div]:border-b-brand text-[#2C4883] [&>div]:rounded-lg [&>div]:bg-[var(--news-color)]
    overflow-x-scroll overflow-y-hidden align-center snap-x snap-proximity xl:[&>div]:w-[15vw] [&>div]:snap-center [&>div]:relative [&>div]:pb-20 [&>div]:[&>a]:absolute [&>div]:[&>a]:bottom-4
    [&>div]:flex [&>div]:shrink-0 [&>div]:flex-col [&>div]:gap-4
