@@ -26,11 +26,11 @@ function Check_Phone () {
     var msg = document. getElementById('feedback-phone');
     var userPhone = document. getElementById('phone');
     var phone = userPhone.value;
-    if (phone === "") { 
-    msg.innerHTML = 'Write phone number.';
+    if (phone === "" ) { 
+    msg.innerHTML = 'Write a phone number.';
     } else if (phone.match(/\D/)) {
     msg.innerHTML = "Can't be letters in phone number.";
-    } else {
+    } else if (phone.match(/^\+?\d{8,15}$/)) {
     msg.innerHTML = "";
     }  
 }/*

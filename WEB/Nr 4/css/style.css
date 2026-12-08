@@ -68,6 +68,25 @@ h2, h3, h4 {
       font-weight: bold;
     } 
   }
+
+    .hover-text::before {
+      content: attr(data-name);
+      position: absolute; 
+      color: var(--text-index);  
+      background-color: var(--text-color-2);
+      padding: 0.25rem 0.5rem;
+      border-radius: 10em; 
+      bottom: -80%;  
+
+      scale: 0;
+      opacity: 0;   
+      transition: all 0.3s ease-in-out;    
+    } #settings::before { right: 1%; }
+    .hover-text:hover::before {
+      scale: 1;
+      opacity: 1;      
+    }
+
 .news-scroller {
 background: linear-gradient(to right, var(--body-color) 15px, transparent) 0 0 / 50px 100%,
 	            radial-gradient(at left, var(--shadow), transparent 70%) 0 0 / 15px 100%,

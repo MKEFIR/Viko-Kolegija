@@ -12,23 +12,26 @@
   <style>@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');</style>
 </head>
 <body>
-    <header class="mb-5 w-full sticky top-0 h-20 lg:h-22 flex justify-between shadow-2xl bg-[var(--body-color)] z-100">
+    <header class="w-full sticky top-0 h-20 lg:h-22 flex justify-between shadow-2xl bg-[var(--body-color)] z-100">
      <div class="flex justify-between w-full mx-1 md:w-fit">
         <a href="../index.html"><div class="bg-[image:var(--tg-logo)] bg-cover bg-no-repeat h-12 w-40 m-2 lg:h-15 lg:w-50 xl:h-18 xl:w-60" ></div></a> <!-- Logotyp -->
       <nav class="">       
         <div class="md:hidden">   <!-- Navigacja Phone-->
-          <button popovertarget="pod-nav" aria-label="Toggle menu" class="menu-btn text-3xl mt-5 mr-3"></button>
+          <button popovertarget="pod-nav" aria-label="Toggle menu" class="menu-btn text-3xl mt-7 mr-5"></button>
           <ul id="pod-nav" class="w-full fixed h-fit rounded-none bg-body text-2xl mx-auto shadow-2xl relative mt-20
             [&>li]:border-b-2 [&>li]:border-b-brand [&>li]:flex [&>li]:justify-center [&>li]:py-2 
             text-[var(--text-color-2)] font-semibold text-3xl sm:text-4xl [&>li]:hover:text-[#85a9df] [&>li]:hover:dark:text-[#2C4883]"  
             popover style="position: fixed;"> 
-            <li class=""><a href="../Apie/Apie.html">Apie Mus</a></li> 
-            <li class=""><a href="../Galerija/Galerija.html">Galerija</a></li>
-            <li class=""><a href="../Kontaktai/Kontaktai.html">Kontaktai</a></li>
-            <li class="opacity-50 *:cursor-not-allowed"><a href="#">TG Labs</a></li>
-            <li class=""><a href="../Anketa/Anketa.html">Anketa</a></li>
+            <li class=""><a href="../Apie/Apie.html">About Us</a></li> 
+            <li class=""><a href="../Galerija/Galerija.html">Gallery</a></li>
+            <li class=""><a href="../Kontaktai/Kontaktai.html">Contacts</a></li>
+            <li class="opacity-50 *:cursor-not-allowed"><a href="#">Game</a></li>
+            <li class=""><a href="../Anketa/Anketa.html">Forms</a></li>
+            <li class=""><a href="../Settings/Settings.html"><span class="lg:size-10 mx-2 bg-[url(../images/tune_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg)] hover:bg-[url(../images/tune_24dp_2C4883_FILL0_wght400_GRAD0_opsz24.svg)]
+                             dark:bg-[url(../images/tune_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] hover:dark:bg-[url(../images/tune_24dp_85A9DF_FILL0_wght400_GRAD0_opsz24.svg)] bg-contain bg-center bg-no-repeat"></span>
+                Settings</a></li>
               <li class="flex p-1 gap-5 items-center justify-center 
-              [&>a]:[&>div]:size-[3rem]  sm:[&>a]:[&>div]:size-[3rem]">                                         
+              [&>a]:[&>div]:size-[3rem]  sm:[&>a]:[&>div]:size-[3rem]">                                           
                 <a href="https://www.facebook.com" target="_blank"><div id="fb"></div></a>
                 <a href="https://www.instagram.com" target="_blank"><div id="in"></div></a>
                 <a href="https://www.x.com" target="_blank"><div id="x"></div></a>
@@ -39,30 +42,32 @@
         <div class="hidden md:block lg:ml-1">                                           <!-- Navigacja -->
           <ul class="flex items-center justify-center gap-3 text-[var(--text-color-2)] text-xl font-bold mt-4 lg:mt-6 lg:text-2xl
                 [&>li]:hover:text-[var(--text-color-4)]">
-            <li class=""><a href="../Apie/Apie.html">Apie Mus</a></li> 
-            <li class="border-b-2"><a href="../Galerija/Galerija.html">Galerija</a></li>
-            <li class=""><a href="../Kontaktai/Kontaktai.html">Kontaktai</a></li>
-            <li class="opacity-50 *:cursor-not-allowed"><a href="#">TG Labs</a></li>
-            <li class=""><a href="../Anketa/Anketa.html">Anketa</a></li>
+            <li class=""><a href="../Apie/Apie.html">About Us</a></li> 
+            <li class=""><a href="../Galerija/Galerija.html">Gallery</a></li>
+            <li class=""><a href="../Kontaktai/Kontaktai.html">Contacts</a></li>
+            <li class="opacity-50 *:cursor-not-allowed"><a href="#">Game</a></li>
+            <li class=""><a href="../Anketa/Anketa.html">Forms</a></li>
           </ul>
          </div>
      </nav>    
     </div> 
      
-<div class="hidden lg:flex gap-3 w-fit m-5  xl:mr-10">                                            <!-- Search -->
-<form id="search-form" class="hidden lg:block" action="https://www.google.com/search" method="get" target="_blank">
+<div class="hidden lg:flex gap-3 w-fit m-5  xl:mr-1 relative">                                            <!-- Search -->
+<form id="search-form" class="hidden lg:flex [&>input]:p-2" action="https://www.google.com/search" method="get" target="_blank">
   <input type="search" name="q" placeholder="Ieškoti šioje svetainėje..." required >
 
   <input type="hidden" name="sitesearch" value="example.com" >
 
-  <button type="submit"><img src="../images/search_icon.png" alt="Search"></button>
+  <button type="submit" class="cursor-pointer lg:size-10 bg-[url(../images/search_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg)] hover:bg-[url(../images/search_24dp_2C4883_FILL0_wght400_GRAD0_opsz24.svg)]
+                             dark:bg-[url(../images/search_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] hover:dark:bg-[url(../images/search_24dp_85A9DF_FILL0_wght400_GRAD0_opsz24.svg)] bg-contain bg-center bg-no-repeat"></button>
 </form>                                                                 <!-- Social Media -->
-     <div class="hidden xl:flex [&>a]:[&>div]:h-[2.5rem] [&>a]:[&>div]:w-[2.5rem] gap-3">                                               
-          <a href="https://www.facebook.com" target="_blank"><div id="fb"></div></a>
-           <a href="https://www.instagram.com" target="_blank"><div id="in"></div></a>
-            <a href="https://www.x.com" target="_blank"><div id="x"></div></a>
-             <a href="https://www.linkedin.com/" target="_blank"><div id="lin"></div></a>
-        </div></div>
+     <div class="hidden xl:flex [&>a]:[&>div]:size-[2.5rem] gap-3">                                               
+          <a class="hover-text" data-name="Facebook" href="https://www.facebook.com" target="_blank"><div id="fb"></div></a>
+           <a class="hover-text" data-name="Instagram" href="https://www.instagram.com" target="_blank"><div id="in"></div></a>
+            <a class="hover-text" data-name="X" href="https://www.x.com" target="_blank"><div id="x"></div></a>
+             <a class="hover-text" data-name="LinkedIn" href="https://www.linkedin.com/" target="_blank"><div id="lin"></div></a>
+        </div><a data-name="Settings" id="settings" href="../Settings/Settings.html" class="hover-text lg:size-11 mx-2 bg-[url(../images/tune_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg)] hover:bg-[url(../images/tune_24dp_2C4883_FILL0_wght400_GRAD0_opsz24.svg)]
+                             dark:bg-[url(../images/tune_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] hover:dark:bg-[url(../images/tune_24dp_85A9DF_FILL0_wght400_GRAD0_opsz24.svg)] bg-contain bg-center bg-no-repeat"></a></div>
     </header>
  <!-- Navigacija -->
 
