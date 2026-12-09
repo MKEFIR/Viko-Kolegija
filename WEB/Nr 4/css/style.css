@@ -69,6 +69,11 @@ h2, h3, h4 {
     } 
   }
 
+  input, textarea, select {
+   background-color: var(--color-forms);
+   color: var(--text-color-1); 
+  }
+
     .hover-text::before {
       content: attr(data-name);
       position: absolute; 
@@ -76,8 +81,7 @@ h2, h3, h4 {
       background-color: var(--text-color-2);
       padding: 0.25rem 0.5rem;
       border-radius: 10em; 
-      bottom: -80%;  
-
+      bottom: -2rem;
       scale: 0;
       opacity: 0;   
       transition: all 0.3s ease-in-out;    

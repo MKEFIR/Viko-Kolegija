@@ -47,6 +47,18 @@ function Check_Email () {
     msg.innerHTML= "";
     }  
 }*/
+function Check () {
+    var msg = document.getElementById('feedback');
+    var USER = document.getElementByClass('message');
+    var user = USER.value;
+    if (user === "" ) { 
+    msg.innerHTML = 'Write a message';
+    } else {
+    msg.innerHTML = "";
+    }  
+}
+
+
 function Check_Email () {
     var msg = document. getElementById('feedback-email');
     var userEmail = document. getElementById('email');

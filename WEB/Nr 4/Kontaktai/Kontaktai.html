@@ -16,7 +16,7 @@
       <nav class="">       
         <div class="md:hidden">   <!-- Navigacja Phone-->
           <button popovertarget="pod-nav" aria-label="Toggle menu" class="menu-btn text-3xl mt-7 mr-5"></button>
-          <ul id="pod-nav" class="w-full fixed h-fit rounded-none bg-body text-2xl mx-auto shadow-2xl relative mt-20
+          <ul id="pod-nav" class="w-full fixed h-fit rounded-none bg-body text-2xl mx-auto shadow-2xl relative
             [&>li]:border-b-2 [&>li]:border-b-brand [&>li]:flex [&>li]:justify-center [&>li]:py-2 
             text-[var(--text-color-2)] font-semibold text-3xl sm:text-4xl [&>li]:hover:text-[#85a9df] [&>li]:hover:dark:text-[#2C4883]"  
             popover style="position: fixed;"> 
@@ -51,8 +51,8 @@
     </div> 
      
 <div class="hidden lg:flex gap-3 w-fit m-5  xl:mr-1 relative">                                            <!-- Search -->
-<form id="search-form" class="hidden lg:flex [&>input]:p-2" action="https://www.google.com/search" method="get" target="_blank">
-  <input type="search" name="q" placeholder="Ieškoti šioje svetainėje..." required >
+<form id="search-form" class="hidden lg:flex [&>input]:p-2 gap-2" action="https://www.google.com/search" method="get" target="_blank">
+  <input class="rounded w-[190px] xl:w-[220px]" type="search" name="q" placeholder="Ieškoti šioje svetainėje..." required >
 
   <input type="hidden" name="sitesearch" value="example.com" >
 
@@ -66,7 +66,11 @@
              <a class="hover-text" data-name="LinkedIn" href="https://www.linkedin.com/" target="_blank"><div id="lin"></div></a>
         </div><a data-name="Settings" id="settings" href="../Settings/Settings.html" class="hover-text lg:size-11 mx-2 bg-[url(../images/tune_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg)] hover:bg-[url(../images/tune_24dp_2C4883_FILL0_wght400_GRAD0_opsz24.svg)]
                              dark:bg-[url(../images/tune_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] hover:dark:bg-[url(../images/tune_24dp_85A9DF_FILL0_wght400_GRAD0_opsz24.svg)] bg-contain bg-center bg-no-repeat"></a></div>
-    </header>
+
+  <a data-name="Settings" id="settings" href="../Settings/Settings.html" class="hidden md:flex lg:hidden hover-text md:size-11 m-4 bg-[url(../images/tune_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg)] hover:bg-[url(../images/tune_24dp_2C4883_FILL0_wght400_GRAD0_opsz24.svg)]
+                             dark:bg-[url(../images/tune_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] hover:dark:bg-[url(../images/tune_24dp_85A9DF_FILL0_wght400_GRAD0_opsz24.svg)] bg-contain bg-center bg-no-repeat"></a>
+      
+</header>
  <!-- Navigacija -->
 
 
@@ -153,38 +157,38 @@
             <h3>CONTACT FORM</h3>
             <p>Užpildykite žemiau esančią formą ir pasirinkite tinkamą skyrių.
             Atsakysime kuo greičiau.</p>
-  <div class="flex flex-wrap -mx-3">
+  <div class="flex flex-wrap -mx-3 [&>div]:[&>textarea]:text-[var(--text-color-1)] [&>div]:[&>input]:text-[var(--text-color-1)] [&>div]:[&>textarea]:bg-[var(--color-forms)] [&>div]:[&>input]:bg-[var(--color-forms)]">
     <div class="w-full md:w-1/2 p-3">
       <label class="block uppercase tracking-wide text-[var(--text-color-2)] text-xs font-bold mb-2" for="first-name">First Name</label>
-      <input class="appearance-none block w-full bg-gray-200 text-gray-700 border border-gray-200 rounded py-3 px-4 leading-tight focus:outline-none focus:bg-gray-100 focus:border-gray-500" id="first-name" type="text" placeholder="Vardas" required>
+      <input class="appearance-none block w-full rounded py-3 px-4 leading-tight focus:outline-none" id="first-name" type="text" placeholder="Vardas" required>
       <div class="pt-1" id="feedback-name" class="feedback"></div>
     </div>
       <div class="w-full md:w-1/2 p-3">
         <label class="block uppercase tracking-wide text-[var(--text-color-2)] text-xs font-bold mb-2" for="last-name">Last Name</label>
-        <input class="appearance-none block w-full bg-gray-200 text-gray-700 border border-gray-200 rounded py-3 px-4 leading-tight focus:outline-none focus:bg-gray-100 focus:border-gray-500" id="last-name" type="text" placeholder="Pavarde" required>
+        <input class="appearance-none block w-full rounded py-3 px-4 leading-tight focus:outline-none" id="last-name" type="text" placeholder="Pavarde" required>
         <div id="feedback-surname" class="feedback"></div>
       </div>
     <div class="w-full md:w-1/2 p-3">
       <label class="block uppercase tracking-wide text-[var(--text-color-2)] text-xs font-bold mb-2" for="phone">Phone</label>
-      <input class="appearance-none block w-full bg-gray-200 text-gray-700 border border-gray-200 rounded py-3 px-4 leading-tight focus:outline-none focus:bg-gray-100 focus:border-gray-500" id="phone" type="number" placeholder="Telefonas" required>
+      <input class="appearance-none block w-full rounded py-3 px-4 leading-tight focus:outline-none" id="phone" type="tel" placeholder="Telefonas" required>
       <div id="feedback-phone" class="feedback"></div>
     </div>
       <div class="w-full md:w-1/2 p-3">
         <label class="block uppercase tracking-wide text-[var(--text-color-2)] text-xs font-bold mb-2" for="email">Email</label>
-        <input class="appearance-none block w-full bg-gray-200 text-gray-700 border border-gray-200 rounded py-3 px-4 leading-tight focus:outline-none focus:bg-gray-100 focus:border-gray-500" id="email" type="email" placeholder="Email" required>
+        <input class="appearance-none block w-full rounded py-3 px-4 leading-tight focus:outline-none" id="email" type="email" placeholder="Email" required>
         <div id="feedback-email" class="feedback"></div>
       </div>
   </div>
     <div class="flex flex-wrap -mx-3 mb-6">
       <div class="w-full p-3">
         <label class="block uppercase tracking-wide text-[var(--text-color-2)] text-xs font-bold mb-2">Subject</label>
-        <input class="appearance-none block w-full bg-gray-200 text-gray-700 border border-gray-200 rounded py-3 px-4 leading-tight focus:outline-none focus:bg-gray-100 focus:border-gray-500" type="text" placeholder="Tema" required>
+        <input class="appearance-none block w-full rounded py-3 px-4 leading-tight focus:outline-none" type="text" placeholder="Tema" required>
       </div>
     </div>
     <div class="flex flex-wrap -mx-3 mb-6">
       <div class="w-full px-3">
         <label for="message" class="block uppercase tracking-wide text-[var(--text-color-2)] text-xs font-bold mb-2">Your message</label>
-        <textarea id="message" rows="4" class="appearance-none block w-full bg-gray-200 text-gray-700 border border-gray-200 rounded py-3 px-4 leading-tight focus:outline-none focus:bg-gray-100 focus:border-gray-500" placeholder="Rašykite savo mintis čia..." required></textarea>
+        <textarea id="message" rows="4" class="appearance-none block w-full rounded py-3 px-4 leading-tight focus:outline-none" placeholder="Rašykite savo mintis čia..." required></textarea>
       </div>
     </div>
     <div class="flex flex-wrap ml-10 mb-6 gap-5 [&>button]:transition-all [&>button]:duration-300 [&>button]:ease-in-out [&>button]:[&>p]:font-bold [&>button]:[&>p]:text-lg hover:[&>button]:cursor-pointer">
