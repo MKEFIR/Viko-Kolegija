@@ -69,7 +69,7 @@
  <!-- Navigacija -->
 <main class="grid grid-cols-[1fr] grid-rows-[1fr_auto_auto] xl:grid-cols-[5fr_1fr] xl:grid-rows-[1fr]">
 
-<content class="p-2 lg:p-5">
+<content class="p-2 lg:p-5 grid grid-cols-[1fr] grid-rows-[1fr] lg:grid-cols-[2fr_1fr] gap-2 lg:gap-5">
 <div class="max-w-3xl">
 <h1 class="text-3xl font-bold text-[var(--text-color-2)] mb-2">Settings</h1>
 <p class="text-[var(--text-color-1)] mb-6">Changes apply instantly and are saved in this browser.</p>
@@ -106,7 +106,7 @@
   </div>
 </fieldset>
 <fieldset class="rounded-lg bg-[var(--aside-color)] border-2 border-[var(--text-forms)] p-4 mb-4">
-  <legend class="px-2 text-xl font-bold text-[var(--text-color-2)]">Accent strenght</legend>
+  <legend class="px-2 text-xl font-bold text-[var(--text-color-2)]">Accent strength</legend>
   <div class="flex flex-wrap gap-3">
     <label class="relative cursor-pointer"><input type="radio" name="second" value="1" class="peer absolute inset-0 opacity-0 cursor-pointer"><span class="flex items-center gap-2 px-4 py-2 rounded-lg border-2 border-[var(--text-forms)] bg-[var(--body-color)] text-[var(--text-color-1)] peer-checked:border-[var(--text-color-2)] peer-checked:font-bold peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[var(--text-color-2)]"><i class="size-4 rounded-full border border-[var(--text-forms)]" style="background:var(--tsc-opt-1)"></i>Lighter</span></label>
     <label class="relative cursor-pointer"><input type="radio" name="second" value="2" class="peer absolute inset-0 opacity-0 cursor-pointer"><span class="flex items-center gap-2 px-4 py-2 rounded-lg border-2 border-[var(--text-forms)] bg-[var(--body-color)] text-[var(--text-color-1)] peer-checked:border-[var(--text-color-2)] peer-checked:font-bold peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[var(--text-color-2)]"><i class="size-4 rounded-full border border-[var(--text-forms)]" style="background:var(--table-sec)"></i>Standart</span></label>
@@ -137,7 +137,25 @@
     <label class="relative cursor-pointer"><input type="radio" name="motion" value="reduced" class="peer absolute inset-0 opacity-0 cursor-pointer"><span class="flex items-center gap-2 px-4 py-2 rounded-lg border-2 border-[var(--text-forms)] bg-[var(--body-color)] text-[var(--text-color-1)] peer-checked:border-[var(--text-color-2)] peer-checked:font-bold peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[var(--text-color-2)]">Reduced</span></label>
   </div>
 </fieldset>
-<button type="button" id="settings-reset" class="cursor-pointer px-4 py-2 rounded-lg bg-[var(--text-color-2)] text-[var(--body-color)] hover:bg-[var(--text-color-4)] hover:text-white transition-all duration-100">Reset to defaults</button>
+<button type="button" id="settings-reset" class="group cursor-pointer flex gap-2 text-[var(--text-color-5)] bg-[var(--text-color-2)] box-border border-2 border-[var(--text-color-2)] hover:bg-[var(--body-color)] hover:text-[var(--text-color-1)]
+ rounded-full shadow-xs font-xl leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none transition-all duration-300 ease-in-out font-bold text-lg lg:text-xl">Reset to defaults
+    <span class="size-6 bg-(image:--reset-icon) bg-contain bg-center bg-no-repeat group-hover:bg-(image:--reset-icon-hover) bg-contain bg-center bg-no-repeat"></span>
+</button>
+</div>
+
+<div class="max-lg:hidden">
+<h2>Example</h2>
+<h3>Lorem Ipsum</h3>
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.  </p>
+<table>
+    <tbody>
+        <tr class="bg-[var(--table-sec)]">
+            <td>Accent strength</td>
+        </tr>   
+        <tr>
+            <td>Default</td>
+        </tr>   
+</table>
 </div>
 </content>
 

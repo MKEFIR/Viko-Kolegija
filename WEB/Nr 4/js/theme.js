@@ -19,7 +19,7 @@
   mq.addEventListener("change", function () { if (state.mode === "auto") apply(); });
  
   document.addEventListener("DOMContentLoaded", function () {
-    apply(); // sync radio buttons (only exist on the settings page)
+    apply();
     document.addEventListener("change", function (e) {
       var r = e.target;
       if (r.matches('input[type="radio"]') && r.name in state) { state[r.name] = r.value; apply(); save(); }

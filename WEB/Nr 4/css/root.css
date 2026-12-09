@@ -166,8 +166,10 @@ main, .maps, .category, .news {
 :root {
   --bg-opt-2: #F4EFE4;  --bg-opt-3: #E4EEE8;
   --news-opt-2: #F4EFE4; --news-opt-3: #E4EEE8;
+  --tg-logo-opt-2: url(../images/Terra_Group_logo_green.png);
+  --tg-logo-opt-3: url(../images/Terra_Group_logo_3.png);
   --txt-opt-2: #333333; --txt-opt-3: #3b2f1e;
-  --acc-opt-2: #1f6b4f; --acc-opt-2-hover: #4fa37d;
+  --acc-opt-2: #014122; --acc-opt-2-hover: #4fa37d;
   --acc-opt-3: #8a2b3a; --acc-opt-3-hover: #d97a8a;
   --tsc-opt-1: #e9ebee; --tsc-opt-2: #c6c7c9;   
   --fs: 16px;
@@ -177,7 +179,7 @@ main, .maps, .category, .news {
   --bg-opt-2: #1a1710;  --bg-opt-3: #0b1a14;
   --news-opt-2: #26221a; --news-opt-3: #12261d;
   --txt-opt-2: #cfd6e0; --txt-opt-3: #e8dcc4;
-  --acc-opt-2: #6fcf9f; --acc-opt-2-hover: #1f6b4f;
+  --acc-opt-2: #6fcf9f; --acc-opt-2-hover: #014122;
   --acc-opt-3: #ff9aa8; --acc-opt-3-hover: #8a2b3a;
   --tsc-opt-1: #202a35; --tsc-opt-2: #101820;   
 }
@@ -188,7 +190,7 @@ main, .maps, .category, .news {
 :root[data-text="2"] { --text-color-1: var(--txt-opt-2); }
 :root[data-text="3"] { --text-color-1: var(--txt-opt-3); }
 
-:root[data-accent="2"] { --text-color-2: var(--acc-opt-2); --text-color-4: var(--acc-opt-2-hover); }
+:root[data-accent="2"] { --text-color-2: var(--acc-opt-2); --text-color-4: var(--acc-opt-2-hover); --tg-logo: var(--tg-logo-opt-2); }
 :root[data-accent="3"] { --text-color-2: var(--acc-opt-3); --text-color-4: var(--acc-opt-3-hover); }
 
 :root[data-size="1"] { --fs: 14px; }

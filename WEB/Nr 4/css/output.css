@@ -466,6 +466,12 @@
   .grid-cols-\[repeat\(auto-fit\,minmax\(min\(16rem\,100\%\)\,1fr\)\)\] {
     grid-template-columns: repeat(auto-fit,minmax(min(16rem, 100%),1fr));
   }
+  .grid-rows-\[1fr\] {
+    grid-template-rows: 1fr;
+  }
+  .grid-rows-\[1fr_auto\] {
+    grid-template-rows: 1fr auto;
+  }
   .grid-rows-\[1fr_auto_auto\] {
     grid-template-rows: 1fr auto auto;
   }
@@ -754,6 +760,9 @@
   .px-4 {
     padding-inline: calc(var(--spacing) * 4);
   }
+  .px-100 {
+    padding-inline: calc(var(--spacing) * 100);
+  }
   .py-2 {
     padding-block: calc(var(--spacing) * 2);
   }
@@ -791,6 +800,10 @@
   .text-3xl {
     font-size: var(--text-3xl);
     line-height: var(--tw-leading, var(--text-3xl--line-height));
+  }
+  .text-lg {
+    font-size: var(--text-lg);
+    line-height: var(--tw-leading, var(--text-lg--line-height));
   }
   .text-sm {
     font-size: var(--text-sm);
@@ -921,6 +934,10 @@
     --tw-duration: 300ms;
     transition-duration: 300ms;
   }
+  .ease-in-out {
+    --tw-ease: var(--ease-in-out);
+    transition-timing-function: var(--ease-in-out);
+  }
   .select-none {
     -webkit-user-select: none;
     user-select: none;
@@ -936,6 +953,12 @@
   }
   :is(.\*\:cursor-not-allowed > *) {
     cursor: not-allowed;
+  }
+  :is(:is(.\*\:\*\:p-4 > *) > *) {
+    padding: calc(var(--spacing) * 4);
+  }
+  :is(.\*\:p-4 > *) {
+    padding: calc(var(--spacing) * 4);
   }
   :is(.\*\:p-5 > *) {
     padding: calc(var(--spacing) * 5);
@@ -1029,6 +1052,11 @@
   }
   .has-\[\:popover-open\]\:overflow-hidden:has(:is(:popover-open)) {
     overflow: hidden;
+  }
+  @media (width < 64rem) {
+    .max-lg\:hidden {
+      display: none;
+    }
   }
   @media (width < 48rem) {
     .max-md\:w-\[150vw\] {
@@ -1164,8 +1192,23 @@
     .lg\:grid-cols-4 {
       grid-template-columns: repeat(4, minmax(0, 1fr));
     }
+    .lg\:grid-cols-\[1fr_1fr\] {
+      grid-template-columns: 1fr 1fr;
+    }
+    .lg\:grid-cols-\[1fr_auto\] {
+      grid-template-columns: 1fr auto;
+    }
+    .lg\:grid-cols-\[2fr_1fr\] {
+      grid-template-columns: 2fr 1fr;
+    }
     .lg\:grid-cols-\[repeat\(auto-fit\,minmax\(20rem\,1fr\)\)\] {
       grid-template-columns: repeat(auto-fit,minmax(20rem,1fr));
+    }
+    .lg\:grid-rows-\[1fr\] {
+      grid-template-rows: 1fr;
+    }
+    .lg\:gap-5 {
+      gap: calc(var(--spacing) * 5);
     }
     .lg\:p-5 {
       padding: calc(var(--spacing) * 5);
@@ -1173,6 +1216,10 @@
     .lg\:text-2xl {
       font-size: var(--text-2xl);
       line-height: var(--tw-leading, var(--text-2xl--line-height));
+    }
+    .lg\:text-xl {
+      font-size: var(--text-xl);
+      line-height: var(--tw-leading, var(--text-xl--line-height));
     }
     :is(.lg\:\*\:w-\[35vw\] > *) {
       width: 35vw;
@@ -1381,6 +1428,9 @@
   }
   .\[\&\>article\]\:p-3 > article {
     padding: calc(var(--spacing) * 3);
+  }
+  .\[\&\>button\]\:cursor-pointer > button {
+    cursor: pointer;
   }
   .\[\&\>button\]\:transition-all > button {
     transition-property: all;
@@ -2060,6 +2110,10 @@
   syntax: "*";
   inherits: false;
 }
+@property --tw-ease {
+  syntax: "*";
+  inherits: false;
+}
 @property --tw-text-shadow-color {
   syntax: "*";
   inherits: false;
@@ -2068,10 +2122,6 @@
   syntax: "<percentage>";
   inherits: false;
   initial-value: 100%;
-}
-@property --tw-ease {
-  syntax: "*";
-  inherits: false;
 }
 @property --tw-translate-x {
   syntax: "*";
@@ -2127,9 +2177,9 @@
       --tw-drop-shadow-alpha: 100%;
       --tw-drop-shadow-size: initial;
       --tw-duration: initial;
+      --tw-ease: initial;
       --tw-text-shadow-color: initial;
       --tw-text-shadow-alpha: 100%;
-      --tw-ease: initial;
       --tw-translate-x: 0;
       --tw-translate-y: 0;
       --tw-translate-z: 0;
