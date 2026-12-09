@@ -1,9 +1,10 @@
 <!DOCTYPE HTML>
 <html lang="lt">
 <head>
-    <title>TerraGroup Labs</title>
+    <title>Settings</title>
   <link rel="icon" type="image/png" href="../images/Terra_Group.png">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="../js/theme.js"></script>
   <link rel="stylesheet" type="text/css" href="../css/root.css">
   <link rel="stylesheet" type="text/css" href="../css/style.css">
   <link href="./../css/output.css" rel="stylesheet">
@@ -25,8 +26,7 @@
             <li class=""><a href="../Kontaktai/Kontaktai.html">Contacts</a></li>
             <li class="opacity-50 *:cursor-not-allowed"><a href="#">Game</a></li>
             <li class=""><a href="../Anketa/Anketa.html">Forms</a></li>
-            <li class=""><a href="../Settings/Settings.html"><span class="lg:size-10 mx-2 bg-[url(../images/tune_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg)] hover:bg-[url(../images/tune_24dp_2C4883_FILL0_wght400_GRAD0_opsz24.svg)]
-                             dark:bg-[url(../images/tune_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] hover:dark:bg-[url(../images/tune_24dp_85A9DF_FILL0_wght400_GRAD0_opsz24.svg)] bg-contain bg-center bg-no-repeat"></span>
+            <li class=""><a href="../Settings/Settings.html"><span class="lg:size-10 mx-2 bg-(image:--settings) hover:bg-(image:--settings-hover) bg-contain bg-center bg-no-repeat"></span>
                 Settings</a></li>
               <li class="flex p-1 gap-5 items-center justify-center 
               [&>a]:[&>div]:size-[3rem]  sm:[&>a]:[&>div]:size-[3rem]">                                           
@@ -56,34 +56,89 @@
 
   <input type="hidden" name="sitesearch" value="example.com" >
 
-  <button type="submit" class="cursor-pointer lg:size-10 bg-[url(../images/search_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg)] hover:bg-[url(../images/search_24dp_2C4883_FILL0_wght400_GRAD0_opsz24.svg)]
-                             dark:bg-[url(../images/search_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] hover:dark:bg-[url(../images/search_24dp_85A9DF_FILL0_wght400_GRAD0_opsz24.svg)] bg-contain bg-center bg-no-repeat"></button>
+  <button type="submit" class="cursor-pointer lg:size-10 bg-(image:--search) hover:bg-(image:--search-hover) bg-contain bg-center bg-no-repeat"></button>
 </form>                                                                 <!-- Social Media -->
      <div class="hidden xl:flex [&>a]:[&>div]:size-[2.5rem] gap-3">                                               
           <a class="hover-text" data-name="Facebook" href="https://www.facebook.com" target="_blank"><div id="fb"></div></a>
            <a class="hover-text" data-name="Instagram" href="https://www.instagram.com" target="_blank"><div id="in"></div></a>
             <a class="hover-text" data-name="X" href="https://www.x.com" target="_blank"><div id="x"></div></a>
              <a class="hover-text" data-name="LinkedIn" href="https://www.linkedin.com/" target="_blank"><div id="lin"></div></a>
-        </div><a data-name="Settings" id="settings" href="../Settings/Settings.html" class="hover-text lg:size-11 mx-2 bg-[url(../images/tune_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg)] hover:bg-[url(../images/tune_24dp_2C4883_FILL0_wght400_GRAD0_opsz24.svg)]
-                             dark:bg-[url(../images/tune_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] hover:dark:bg-[url(../images/tune_24dp_85A9DF_FILL0_wght400_GRAD0_opsz24.svg)] bg-contain bg-center bg-no-repeat"></a></div>
-    <a data-name="Settings" id="settings" href="../Settings/Settings.html" class="hidden md:flex lg:hidden hover-text md:size-11 m-4 bg-[url(../images/tune_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg)] hover:bg-[url(../images/tune_24dp_2C4883_FILL0_wght400_GRAD0_opsz24.svg)]
-                             dark:bg-[url(../images/tune_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] hover:dark:bg-[url(../images/tune_24dp_85A9DF_FILL0_wght400_GRAD0_opsz24.svg)] bg-contain bg-center bg-no-repeat"></a>
+        </div><a data-name="Settings" id="settings" href="../Settings/Settings.html" class="hover-text lg:size-11 mx-2 bg-(image:--settings) hover:bg-(image:--settings-hover) bg-contain bg-center bg-no-repeat"></a></div>
+    <a data-name="Settings" id="settings" href="../Settings/Settings.html" class="hidden md:flex lg:hidden hover-text md:size-9 m-4 bg-(image:--settings) hover:bg-(image:--settings-hover) bg-contain bg-center bg-no-repeat"></a>
  </header>
  <!-- Navigacija -->
 <main class="grid grid-cols-[1fr] grid-rows-[1fr_auto_auto] xl:grid-cols-[5fr_1fr] xl:grid-rows-[1fr]">
 
 <content class="p-2 lg:p-5">
-
-<div>
-
-
-
+<div class="max-w-3xl">
+<h1 class="text-3xl font-bold text-[var(--text-color-2)] mb-2">Settings</h1>
+<p class="text-[var(--text-color-1)] mb-6">Changes apply instantly and are saved in this browser.</p>
+<fieldset class="rounded-lg bg-[var(--aside-color)] border-2 border-[var(--text-forms)] p-4 mb-4">
+  <legend class="px-2 text-xl font-bold text-[var(--text-color-2)]">Mode</legend>
+  <div class="flex flex-wrap gap-3">
+    <label class="relative cursor-pointer"><input type="radio" name="mode" value="light" class="peer absolute inset-0 opacity-0 cursor-pointer"><span class="flex items-center gap-2 px-4 py-2 rounded-lg border-2 border-[var(--text-forms)] bg-[var(--body-color)] text-[var(--text-color-1)] peer-checked:border-[var(--text-color-2)] peer-checked:font-bold peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[var(--text-color-2)]">Light</span></label>
+    <label class="relative cursor-pointer"><input type="radio" name="mode" value="dark" class="peer absolute inset-0 opacity-0 cursor-pointer"><span class="flex items-center gap-2 px-4 py-2 rounded-lg border-2 border-[var(--text-forms)] bg-[var(--body-color)] text-[var(--text-color-1)] peer-checked:border-[var(--text-color-2)] peer-checked:font-bold peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[var(--text-color-2)]">Dark</span></label>
+    <label class="relative cursor-pointer"><input type="radio" name="mode" value="auto" class="peer absolute inset-0 opacity-0 cursor-pointer"><span class="flex items-center gap-2 px-4 py-2 rounded-lg border-2 border-[var(--text-forms)] bg-[var(--body-color)] text-[var(--text-color-1)] peer-checked:border-[var(--text-color-2)] peer-checked:font-bold peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[var(--text-color-2)]">Match my device</span></label>
+  </div>
+</fieldset>
+<fieldset class="rounded-lg bg-[var(--aside-color)] border-2 border-[var(--text-forms)] p-4 mb-4">
+  <legend class="px-2 text-xl font-bold text-[var(--text-color-2)]">Background color</legend>
+  <div class="flex flex-wrap gap-3">
+    <label class="relative cursor-pointer"><input type="radio" name="bg" value="1" class="peer absolute inset-0 opacity-0 cursor-pointer"><span class="flex items-center gap-2 px-4 py-2 rounded-lg border-2 border-[var(--text-forms)] bg-[var(--body-color)] text-[var(--text-color-1)] peer-checked:border-[var(--text-color-2)] peer-checked:font-bold peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[var(--text-color-2)]"><i class="size-4 rounded-full border border-[var(--text-forms)]" style="background:var(--body-color)"></i>Default</span></label>
+    <label class="relative cursor-pointer"><input type="radio" name="bg" value="2" class="peer absolute inset-0 opacity-0 cursor-pointer"><span class="flex items-center gap-2 px-4 py-2 rounded-lg border-2 border-[var(--text-forms)] bg-[var(--body-color)] text-[var(--text-color-1)] peer-checked:border-[var(--text-color-2)] peer-checked:font-bold peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[var(--text-color-2)]"><i class="size-4 rounded-full border border-[var(--text-forms)]" style="background:var(--bg-opt-2)"></i>Warm</span></label>
+    <label class="relative cursor-pointer"><input type="radio" name="bg" value="3" class="peer absolute inset-0 opacity-0 cursor-pointer"><span class="flex items-center gap-2 px-4 py-2 rounded-lg border-2 border-[var(--text-forms)] bg-[var(--body-color)] text-[var(--text-color-1)] peer-checked:border-[var(--text-color-2)] peer-checked:font-bold peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[var(--text-color-2)]"><i class="size-4 rounded-full border border-[var(--text-forms)]" style="background:var(--bg-opt-3)"></i>Green</span></label>
+  </div>
+</fieldset>
+<fieldset class="rounded-lg bg-[var(--aside-color)] border-2 border-[var(--text-forms)] p-4 mb-4">
+  <legend class="px-2 text-xl font-bold text-[var(--text-color-2)]">Text color</legend>
+  <div class="flex flex-wrap gap-3">
+    <label class="relative cursor-pointer"><input type="radio" name="text" value="1" class="peer absolute inset-0 opacity-0 cursor-pointer"><span class="flex items-center gap-2 px-4 py-2 rounded-lg border-2 border-[var(--text-forms)] bg-[var(--body-color)] text-[var(--text-color-1)] peer-checked:border-[var(--text-color-2)] peer-checked:font-bold peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[var(--text-color-2)]">Default</span></label>
+    <label class="relative cursor-pointer"><input type="radio" name="text" value="2" class="peer absolute inset-0 opacity-0 cursor-pointer"><span class="flex items-center gap-2 px-4 py-2 rounded-lg border-2 border-[var(--text-forms)] bg-[var(--body-color)] text-[var(--text-color-1)] peer-checked:border-[var(--text-color-2)] peer-checked:font-bold peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[var(--text-color-2)]">Soft</span></label>
+    <label class="relative cursor-pointer"><input type="radio" name="text" value="3" class="peer absolute inset-0 opacity-0 cursor-pointer"><span class="flex items-center gap-2 px-4 py-2 rounded-lg border-2 border-[var(--text-forms)] bg-[var(--body-color)] text-[var(--text-color-1)] peer-checked:border-[var(--text-color-2)] peer-checked:font-bold peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[var(--text-color-2)]">Sepia</span></label>
+  </div>
+</fieldset>
+<fieldset class="rounded-lg bg-[var(--aside-color)] border-2 border-[var(--text-forms)] p-4 mb-4">
+  <legend class="px-2 text-xl font-bold text-[var(--text-color-2)]">Accent color</legend>
+  <div class="flex flex-wrap gap-3">
+    <label class="relative cursor-pointer"><input type="radio" name="accent" value="1" class="peer absolute inset-0 opacity-0 cursor-pointer"><span class="flex items-center gap-2 px-4 py-2 rounded-lg border-2 border-[var(--text-forms)] bg-[var(--body-color)] text-[var(--text-color-1)] peer-checked:border-[var(--text-color-2)] peer-checked:font-bold peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[var(--text-color-2)]"><i class="size-4 rounded-full border border-[var(--text-forms)]" style="background:#2C4883"></i>Blue</span></label>
+    <label class="relative cursor-pointer"><input type="radio" name="accent" value="2" class="peer absolute inset-0 opacity-0 cursor-pointer"><span class="flex items-center gap-2 px-4 py-2 rounded-lg border-2 border-[var(--text-forms)] bg-[var(--body-color)] text-[var(--text-color-1)] peer-checked:border-[var(--text-color-2)] peer-checked:font-bold peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[var(--text-color-2)]"><i class="size-4 rounded-full border border-[var(--text-forms)]" style="background:var(--acc-opt-2)"></i>Green</span></label>
+    <label class="relative cursor-pointer"><input type="radio" name="accent" value="3" class="peer absolute inset-0 opacity-0 cursor-pointer"><span class="flex items-center gap-2 px-4 py-2 rounded-lg border-2 border-[var(--text-forms)] bg-[var(--body-color)] text-[var(--text-color-1)] peer-checked:border-[var(--text-color-2)] peer-checked:font-bold peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[var(--text-color-2)]"><i class="size-4 rounded-full border border-[var(--text-forms)]" style="background:var(--acc-opt-3)"></i>Red</span></label>
+  </div>
+</fieldset>
+<fieldset class="rounded-lg bg-[var(--aside-color)] border-2 border-[var(--text-forms)] p-4 mb-4">
+  <legend class="px-2 text-xl font-bold text-[var(--text-color-2)]">Accent strenght</legend>
+  <div class="flex flex-wrap gap-3">
+    <label class="relative cursor-pointer"><input type="radio" name="second" value="1" class="peer absolute inset-0 opacity-0 cursor-pointer"><span class="flex items-center gap-2 px-4 py-2 rounded-lg border-2 border-[var(--text-forms)] bg-[var(--body-color)] text-[var(--text-color-1)] peer-checked:border-[var(--text-color-2)] peer-checked:font-bold peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[var(--text-color-2)]"><i class="size-4 rounded-full border border-[var(--text-forms)]" style="background:var(--tsc-opt-1)"></i>Lighter</span></label>
+    <label class="relative cursor-pointer"><input type="radio" name="second" value="2" class="peer absolute inset-0 opacity-0 cursor-pointer"><span class="flex items-center gap-2 px-4 py-2 rounded-lg border-2 border-[var(--text-forms)] bg-[var(--body-color)] text-[var(--text-color-1)] peer-checked:border-[var(--text-color-2)] peer-checked:font-bold peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[var(--text-color-2)]"><i class="size-4 rounded-full border border-[var(--text-forms)]" style="background:var(--table-sec)"></i>Standart</span></label>
+    <label class="relative cursor-pointer"><input type="radio" name="second" value="3" class="peer absolute inset-0 opacity-0 cursor-pointer"><span class="flex items-center gap-2 px-4 py-2 rounded-lg border-2 border-[var(--text-forms)] bg-[var(--body-color)] text-[var(--text-color-1)] peer-checked:border-[var(--text-color-2)] peer-checked:font-bold peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[var(--text-color-2)]"><i class="size-4 rounded-full border border-[var(--text-forms)]" style="background:var(--tsc-opt-2)"></i>Darker</span></label>
+  </div>
+</fieldset>
+<fieldset class="rounded-lg bg-[var(--aside-color)] border-2 border-[var(--text-forms)] p-4 mb-4">
+  <legend class="px-2 text-xl font-bold text-[var(--text-color-2)]">Font size</legend>
+  <div class="flex flex-wrap gap-3">
+    <label class="relative cursor-pointer"><input type="radio" name="size" value="1" class="peer absolute inset-0 opacity-0 cursor-pointer"><span class="flex items-center gap-2 px-4 py-2 rounded-lg border-2 border-[var(--text-forms)] bg-[var(--body-color)] text-[var(--text-color-1)] peer-checked:border-[var(--text-color-2)] peer-checked:font-bold peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[var(--text-color-2)]">Small</span></label>
+    <label class="relative cursor-pointer"><input type="radio" name="size" value="2" class="peer absolute inset-0 opacity-0 cursor-pointer"><span class="flex items-center gap-2 px-4 py-2 rounded-lg border-2 border-[var(--text-forms)] bg-[var(--body-color)] text-[var(--text-color-1)] peer-checked:border-[var(--text-color-2)] peer-checked:font-bold peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[var(--text-color-2)]">Medium</span></label>
+    <label class="relative cursor-pointer"><input type="radio" name="size" value="3" class="peer absolute inset-0 opacity-0 cursor-pointer"><span class="flex items-center gap-2 px-4 py-2 rounded-lg border-2 border-[var(--text-forms)] bg-[var(--body-color)] text-[var(--text-color-1)] peer-checked:border-[var(--text-color-2)] peer-checked:font-bold peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[var(--text-color-2)]">Large</span></label>
+    <label class="relative cursor-pointer"><input type="radio" name="size" value="4" class="peer absolute inset-0 opacity-0 cursor-pointer"><span class="flex items-center gap-2 px-4 py-2 rounded-lg border-2 border-[var(--text-forms)] bg-[var(--body-color)] text-[var(--text-color-1)] peer-checked:border-[var(--text-color-2)] peer-checked:font-bold peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[var(--text-color-2)]">Extra large</span></label>
+  </div>
+</fieldset>
+<fieldset class="rounded-lg bg-[var(--aside-color)] border-2 border-[var(--text-forms)] p-4 mb-4">
+  <legend class="px-2 text-xl font-bold text-[var(--text-color-2)]">Font</legend>
+  <div class="flex flex-wrap gap-3">
+    <label class="relative cursor-pointer"><input type="radio" name="font" value="roboto" class="peer absolute inset-0 opacity-0 cursor-pointer"><span class="flex items-center gap-2 px-4 py-2 rounded-lg border-2 border-[var(--text-forms)] bg-[var(--body-color)] text-[var(--text-color-1)] peer-checked:border-[var(--text-color-2)] peer-checked:font-bold peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[var(--text-color-2)]">Roboto</span></label>
+    <label class="relative cursor-pointer"><input type="radio" name="font" value="serif" class="peer absolute inset-0 opacity-0 cursor-pointer"><span class="flex items-center gap-2 px-4 py-2 rounded-lg border-2 border-[var(--text-forms)] bg-[var(--body-color)] text-[var(--text-color-1)] peer-checked:border-[var(--text-color-2)] peer-checked:font-bold peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[var(--text-color-2)]">Serif</span></label>
+    <label class="relative cursor-pointer"><input type="radio" name="font" value="mono" class="peer absolute inset-0 opacity-0 cursor-pointer"><span class="flex items-center gap-2 px-4 py-2 rounded-lg border-2 border-[var(--text-forms)] bg-[var(--body-color)] text-[var(--text-color-1)] peer-checked:border-[var(--text-color-2)] peer-checked:font-bold peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[var(--text-color-2)]">Monospace</span></label>
+  </div>
+</fieldset>
+<fieldset class="rounded-lg bg-[var(--aside-color)] border-2 border-[var(--text-forms)] p-4 mb-4">
+  <legend class="px-2 text-xl font-bold text-[var(--text-color-2)]">Animations</legend>
+  <div class="flex flex-wrap gap-3">
+    <label class="relative cursor-pointer"><input type="radio" name="motion" value="full" class="peer absolute inset-0 opacity-0 cursor-pointer"><span class="flex items-center gap-2 px-4 py-2 rounded-lg border-2 border-[var(--text-forms)] bg-[var(--body-color)] text-[var(--text-color-1)] peer-checked:border-[var(--text-color-2)] peer-checked:font-bold peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[var(--text-color-2)]">On</span></label>
+    <label class="relative cursor-pointer"><input type="radio" name="motion" value="reduced" class="peer absolute inset-0 opacity-0 cursor-pointer"><span class="flex items-center gap-2 px-4 py-2 rounded-lg border-2 border-[var(--text-forms)] bg-[var(--body-color)] text-[var(--text-color-1)] peer-checked:border-[var(--text-color-2)] peer-checked:font-bold peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[var(--text-color-2)]">Reduced</span></label>
+  </div>
+</fieldset>
+<button type="button" id="settings-reset" class="cursor-pointer px-4 py-2 rounded-lg bg-[var(--text-color-2)] text-[var(--body-color)] hover:bg-[var(--text-color-4)] hover:text-white transition-all duration-100">Reset to defaults</button>
 </div>
-
-
-
-
-
 </content>
 
 <aside class="bg-[var(--aside-color)] rounded-lg divide-y-3 divide-[var(--text-color-2)] p-3">
@@ -100,9 +155,9 @@
     </div></div>
 
    <div class="news m-5">
-    <h2 class="text-[#2C4883] dark:text-[#85a9df] text-xl font-bold border-b-2 border-b-brand w-min sm:w-fit">LATEST NEWS & ANNOUNCEMENTS</h2>
+    <h2 class="text-[var(--text-color-2)] text-xl font-bold border-b-2 border-b-brand w-min sm:w-fit">LATEST NEWS & ANNOUNCEMENTS</h2>
    <div data-drag-scroll class="news-scroller w-[80vw]  [&>div]:w-[80vw] cursor-grab active:cursor-grabbing [&>div]:*:select-none
-   flex gap-[2vw] p-3 mx-auto *:p-5 [&>div]:border-3 [&>div]:border-b-brand text-[#2C4883] [&>div]:rounded-lg [&>div]:bg-[var(--news-color)]
+   flex gap-[2vw] p-3 mx-auto *:p-5 [&>div]:border-3 [&>div]:border-[var(--text-color-2)] text-[var(--text-color-1)] [&>div]:rounded-lg [&>div]:bg-[var(--news-color)]
    overflow-x-scroll overflow-y-hidden align-center snap-x snap-proximity xl:[&>div]:w-[15vw] [&>div]:snap-center [&>div]:relative [&>div]:pb-20 [&>div]:[&>a]:absolute [&>div]:[&>a]:bottom-4
    [&>div]:flex [&>div]:shrink-0 [&>div]:flex-col [&>div]:gap-4
    [&>div]:[&>a]:border-b-2 [&>div]:[&>a]:border-b-brand [&>div]:[&>a]:rounded-lg [&>div]:[&>a]:w-fit [&>div]:[&>a]:p-2 [&>div]:[&>a]:bg-[var(--text-color-2)] [&>div]:[&>a]:text-[var(--news-color)] [&>div]:[&>a]:h-min
@@ -119,7 +174,7 @@
             coordinate with contracted security providers to support personnel safety 
             and maintain continuity across designated facilities.</p>
         <a click href="#" class="group flex gap-2">Read More
-         <span class="size-6 bg-[url(../images/read_more_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] dark:bg-[url(../images/read_more_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg)] dark:group-hover:bg-[url(../images/read_more_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)]"></span>
+         <span class="size-6 bg-(image:--read-more) group-hover:bg-(image:--read-more-hover) bg-contain bg-center bg-no-repeat"></span>
         </a>  
     </div>
     <div class="news-box"><div>CORPORATE NOTICE · SEP 2015</div>
@@ -129,7 +184,7 @@
              TerraGroup advises all relevant parties that normal 
         operational schedules and communication channels may be disrupted</p>
         <a click href="#" class="group flex gap-2">Read More
-         <span class="size-6 bg-[url(../images/read_more_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] dark:bg-[url(../images/read_more_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg)] dark:group-hover:bg-[url(../images/read_more_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)]"></span>
+         <span class="size-6 bg-(image:--read-more) group-hover:bg-(image:--read-more-hover) bg-contain bg-center bg-no-repeat"></span>
         </a> 
     </div>
     
@@ -138,7 +193,7 @@
 
         <p>TerraGroup International today announced a long-term investment and cooperation agreement with regional representatives in Norvinsk, marking a significant expansion of the company's activities in northwestern Russia.</p>
         <a click href="#" class="group flex gap-2">Read More
-         <span class="size-6 bg-[url(../images/read_more_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] dark:bg-[url(../images/read_more_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg)] dark:group-hover:bg-[url(../images/read_more_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)]"></span>
+         <span class="size-6 bg-(image:--read-more) group-hover:bg-(image:--read-more-hover) bg-contain bg-center bg-no-repeat"></span>
         </a> 
     </div>
         
@@ -147,7 +202,7 @@
 
         <p>TerraGroup Labs PLC announces expanded research initiatives focused on crop resilience, sustainable agriculture, and next-generation farming technologies.</p>
         <a click href="#" class="group flex gap-2">Read More
-         <span class="size-6 bg-[url(../images/read_more_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] dark:bg-[url(../images/read_more_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg)] dark:group-hover:bg-[url(../images/read_more_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)]"></span>
+         <span class="size-6 bg-(image:--read-more) group-hover:bg-(image:--read-more-hover) bg-contain bg-center bg-no-repeat"></span>
         </a> 
     </div>
 
@@ -156,7 +211,7 @@
 
         <p>Under its existing service agreement, USEC will assist with access management, emergency readiness, and the protection of designated TerraGroup facilities and personnel.</p>
         <a click href="#" class="group flex gap-2">Read More
-         <span class="size-6 bg-[url(../images/read_more_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] dark:bg-[url(../images/read_more_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg)] dark:group-hover:bg-[url(../images/read_more_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)]"></span>
+         <span class="size-6 bg-(image:--read-more) group-hover:bg-(image:--read-more-hover) bg-contain bg-center bg-no-repeat"></span>
         </a> 
     </div>
 
@@ -165,7 +220,7 @@
 
         <p>Today, TerraGroup signs a contract with USEC. From that moment on, USEC operates as the corporation's private army, responsible for protecting its secrets and facilities.</p>
         <a click href="#" class="group flex gap-2">Read More
-         <span class="size-6 bg-[url(../images/read_more_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] dark:bg-[url(../images/read_more_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg)] dark:group-hover:bg-[url(../images/read_more_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)]"></span>
+         <span class="size-6 bg-(image:--read-more) group-hover:bg-(image:--read-more-hover) bg-contain bg-center bg-no-repeat"></span>
         </a> 
     </div>
 

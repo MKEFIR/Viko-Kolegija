@@ -1,9 +1,10 @@
 <!DOCTYPE HTML>
-<html lang="lt">
+<html>
 <head>
     <title>Anketa</title>
   <link rel="icon" type="image/png" href="../images/Terra_Group.png">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="../js/theme.js"></script>
   <link rel="stylesheet" type="text/css" href="../css/root.css">
   <link rel="stylesheet" type="text/css" href="../css/style.css">
   <link href="./../css/output.css" rel="stylesheet">
@@ -56,18 +57,15 @@
 
   <input type="hidden" name="sitesearch" value="example.com" >
 
-  <button type="submit" class="cursor-pointer lg:size-10 bg-[url(../images/search_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg)] hover:bg-[url(../images/search_24dp_2C4883_FILL0_wght400_GRAD0_opsz24.svg)]
-                             dark:bg-[url(../images/search_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] hover:dark:bg-[url(../images/search_24dp_85A9DF_FILL0_wght400_GRAD0_opsz24.svg)] bg-contain bg-center bg-no-repeat"></button>
+  <button type="submit" class="cursor-pointer lg:size-10 bg-(image:--search) hover:bg-(image:--search-hover) bg-contain bg-center bg-no-repeat"></button>
 </form>                                                                 <!-- Social Media -->
      <div class="hidden xl:flex [&>a]:[&>div]:size-[2.5rem] gap-3">                                               
           <a class="hover-text" data-name="Facebook" href="https://www.facebook.com" target="_blank"><div id="fb"></div></a>
            <a class="hover-text" data-name="Instagram" href="https://www.instagram.com" target="_blank"><div id="in"></div></a>
             <a class="hover-text" data-name="X" href="https://www.x.com" target="_blank"><div id="x"></div></a>
              <a class="hover-text" data-name="LinkedIn" href="https://www.linkedin.com/" target="_blank"><div id="lin"></div></a>
-        </div><a data-name="Settings" id="settings" href="../Settings/Settings.html" class="hover-text lg:size-11 mx-2 bg-[url(../images/tune_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg)] hover:bg-[url(../images/tune_24dp_2C4883_FILL0_wght400_GRAD0_opsz24.svg)]
-                             dark:bg-[url(../images/tune_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] hover:dark:bg-[url(../images/tune_24dp_85A9DF_FILL0_wght400_GRAD0_opsz24.svg)] bg-contain bg-center bg-no-repeat"></a></div>
-    <a data-name="Settings" id="settings" href="../Settings/Settings.html" class="hidden md:flex lg:hidden hover-text md:size-11 m-4 bg-[url(../images/tune_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg)] hover:bg-[url(../images/tune_24dp_2C4883_FILL0_wght400_GRAD0_opsz24.svg)]
-                             dark:bg-[url(../images/tune_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] hover:dark:bg-[url(../images/tune_24dp_85A9DF_FILL0_wght400_GRAD0_opsz24.svg)] bg-contain bg-center bg-no-repeat"></a>
+        </div><a data-name="Settings" id="settings" href="../Settings/Settings.html" class="hover-text lg:size-11 mx-2 bg-(image:--settings) hover:bg-(image:--settings-hover) bg-contain bg-center bg-no-repeat"></a></div>
+    <a data-name="Settings" id="settings" href="../Settings/Settings.html" class="hidden md:flex lg:hidden hover-text md:size-9 m-4 bg-(image:--settings) hover:bg-(image:--settings-hover) bg-contain bg-center bg-no-repeat"></a>
  </header>
  <!-- Navigacija -->
 
@@ -202,13 +200,11 @@
     <div class="flex flex-wrap ml-10 mb-6 gap-5 [&>button]:transition-all [&>button]:duration-300 [&>button]:ease-in-out [&>button]:[&>p]:font-bold [&>button]:[&>p]:text-lg hover:[&>button]:cursor-pointer">
       <button type="submit" class="group flex gap-2 text-[var(--text-color-5)] bg-[var(--text-color-2)] box-border border-2 border-[var(--text-color-2)] hover:bg-[var(--body-color)] hover:text-[var(--text-color-1)] rounded-full focus:ring-4 focus:ring-brand-medium shadow-xs font-xl leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">
         <p>Send</p>
-        <span class="size-6 bg-[url(../images/send_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] group-hover:bg-[url(../images/send_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg)]
-                             dark:bg-[url(../images/send_24dp_05111B_FILL0_wght400_GRAD0_opsz24.svg)] group-hover:dark:bg-[url(../images/send_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] bg-contain bg-center bg-no-repeat"></span>
+        <span class="size-6 bg-(image:--send-icon) bg-contain bg-center bg-no-repeat group-hover:bg-(image:--send-icon-hover) bg-contain bg-center bg-no-repeat"></span>
       </button>
       <button type="reset" class="group flex gap-2 text-[var(--text-color-5)] bg-[var(--text-color-2)] box-border border-2 border-[var(--text-color-2)] hover:bg-[var(--body-color)] hover:text-[var(--text-color-1)] rounded-full focus:ring-4 focus:ring-brand-medium shadow-xs font-xl leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">
         <p>Reset</p>
-        <span class="size-6 bg-[url(../images/restart_alt_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] group-hover:bg-[url(../images/restart_alt_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg)]
-                             dark:bg-[url(../images/restart_alt_24dp_05111B_FILL0_wght400_GRAD0_opsz24.svg)] group-hover:dark:bg-[url(../images/restart_alt_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] bg-contain bg-center bg-no-repeat"></span>
+        <span class="size-6 bg-(image:--reset-icon) bg-contain bg-center bg-no-repeat group-hover:bg-(image:--reset-icon-hover) bg-contain bg-center bg-no-repeat"></span>
       </button>
     </div></span></div>
         </form> 
@@ -231,7 +227,7 @@
    <div class="news m-5">
     <h2 class="text-[#2C4883] dark:text-[#85a9df] text-xl font-bold border-b-2 border-b-brand w-min sm:w-fit">LATEST NEWS & ANNOUNCEMENTS</h2>
    <div data-drag-scroll class="news-scroller w-[80vw]  [&>div]:w-[80vw] cursor-grab active:cursor-grabbing [&>div]:*:select-none
-   flex gap-[2vw] p-3 mx-auto *:p-5 [&>div]:border-3 [&>div]:border-b-brand text-[#2C4883] [&>div]:rounded-lg [&>div]:bg-[var(--news-color)]
+   flex gap-[2vw] p-3 mx-auto *:p-5 [&>div]:border-3 [&>div]:border-[var(--text-color-2)] text-[var(--text-color-1)] [&>div]:rounded-lg [&>div]:bg-[var(--news-color)]
    overflow-x-scroll overflow-y-hidden align-center snap-x snap-proximity xl:[&>div]:w-[15vw] [&>div]:snap-center [&>div]:relative [&>div]:pb-20 [&>div]:[&>a]:absolute [&>div]:[&>a]:bottom-4
    [&>div]:flex [&>div]:shrink-0 [&>div]:flex-col [&>div]:gap-4
    [&>div]:[&>a]:border-b-2 [&>div]:[&>a]:border-b-brand [&>div]:[&>a]:rounded-lg [&>div]:[&>a]:w-fit [&>div]:[&>a]:p-2 [&>div]:[&>a]:bg-[var(--text-color-2)] [&>div]:[&>a]:text-[var(--news-color)] [&>div]:[&>a]:h-min
@@ -248,7 +244,7 @@
             coordinate with contracted security providers to support personnel safety 
             and maintain continuity across designated facilities.</p>
         <a click href="#" class="group flex gap-2">Read More
-         <span class="size-6 bg-[url(../images/read_more_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] dark:bg-[url(../images/read_more_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg)] dark:group-hover:bg-[url(../images/read_more_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)]"></span>
+         <span class="size-6 bg-(image:--read-more) group-hover:bg-(image:--read-more-hover) bg-contain bg-center bg-no-repeat"></span>
         </a>  
     </div>
     <div class="news-box"><div>CORPORATE NOTICE · SEP 2015</div>
@@ -258,7 +254,7 @@
              TerraGroup advises all relevant parties that normal 
         operational schedules and communication channels may be disrupted</p>
         <a click href="#" class="group flex gap-2">Read More
-         <span class="size-6 bg-[url(../images/read_more_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] dark:bg-[url(../images/read_more_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg)] dark:group-hover:bg-[url(../images/read_more_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)]"></span>
+         <span class="size-6 bg-(image:--read-more) group-hover:bg-(image:--read-more-hover) bg-contain bg-center bg-no-repeat"></span>
         </a> 
     </div>
     
@@ -267,7 +263,7 @@
 
         <p>TerraGroup International today announced a long-term investment and cooperation agreement with regional representatives in Norvinsk, marking a significant expansion of the company's activities in northwestern Russia.</p>
         <a click href="#" class="group flex gap-2">Read More
-         <span class="size-6 bg-[url(../images/read_more_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] dark:bg-[url(../images/read_more_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg)] dark:group-hover:bg-[url(../images/read_more_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)]"></span>
+         <span class="size-6 bg-(image:--read-more) group-hover:bg-(image:--read-more-hover) bg-contain bg-center bg-no-repeat"></span>
         </a> 
     </div>
         
@@ -276,7 +272,7 @@
 
         <p>TerraGroup Labs PLC announces expanded research initiatives focused on crop resilience, sustainable agriculture, and next-generation farming technologies.</p>
         <a click href="#" class="group flex gap-2">Read More
-         <span class="size-6 bg-[url(../images/read_more_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] dark:bg-[url(../images/read_more_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg)] dark:group-hover:bg-[url(../images/read_more_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)]"></span>
+         <span class="size-6 bg-(image:--read-more) group-hover:bg-(image:--read-more-hover) bg-contain bg-center bg-no-repeat"></span>
         </a> 
     </div>
 
@@ -285,7 +281,7 @@
 
         <p>Under its existing service agreement, USEC will assist with access management, emergency readiness, and the protection of designated TerraGroup facilities and personnel.</p>
         <a click href="#" class="group flex gap-2">Read More
-         <span class="size-6 bg-[url(../images/read_more_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] dark:bg-[url(../images/read_more_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg)] dark:group-hover:bg-[url(../images/read_more_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)]"></span>
+         <span class="size-6 bg-(image:--read-more) group-hover:bg-(image:--read-more-hover) bg-contain bg-center bg-no-repeat"></span>
         </a> 
     </div>
 
@@ -294,7 +290,7 @@
 
         <p>Today, TerraGroup signs a contract with USEC. From that moment on, USEC operates as the corporation's private army, responsible for protecting its secrets and facilities.</p>
         <a click href="#" class="group flex gap-2">Read More
-         <span class="size-6 bg-[url(../images/read_more_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)] dark:bg-[url(../images/read_more_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg)] dark:group-hover:bg-[url(../images/read_more_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg)]"></span>
+         <span class="size-6 bg-(image:--read-more) group-hover:bg-(image:--read-more-hover) bg-contain bg-center bg-no-repeat"></span>
         </a> 
     </div>
 

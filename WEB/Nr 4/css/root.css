@@ -19,7 +19,7 @@
 --news-color: #EFF2F7;
     --news-border-bottom: #0C1D2D;
     --news-border-top: white;
---aside-color: rgba(240, 248, 255, 0.5);
+--aside-color: #f0f8ff80;
 --text-bright-color: #2C4883;
 --text-dark-color: whitesmoke;
 --text-dark-hover: #2C4883;
@@ -31,8 +31,6 @@
 --footer-text-hover: rgb(133, 169, 223);
 --footer-border: #2C4883;
 
---color-a: rgb(133, 169, 223);
---color-b: #2C4883;
 --table-sec: #dee0e3;
 --border: white;
 --send: url(../images/send_24dp_2C4883_FILL0_wght400_GRAD0_opsz24.svg);
@@ -55,15 +53,19 @@
 --con-public: url(../images/contacts/public_24dp_04306F_FILL0_wght400_GRAD0_opsz24.svg);
 --con-schedule: url(../images/contacts/schedule_24dp_04306F_FILL0_wght400_GRAD0_opsz24.svg);
 
---labs-logo: url(../images/TGLabs_logo_transparent.webp);
---about: url(../images/categories/person_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg);
---gallery: url(../images/categories/image_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg);
---contacts: url(../images/categories/contacts_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg);
---labs: url(../images/categories/labs_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg);
---forms: url(../images/categories/grading_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg);
---pin: url(../images/location_on_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg);
-}@media (prefers-color-scheme: dark){
-:root {/*Góra*/
+--settings: url(../images/tune_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg);
+--settings-hover: url(../images/tune_24dp_2C4883_FILL0_wght400_GRAD0_opsz24.svg);
+--search: url(../images/search_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg);
+--search-hover: url(../images/search_24dp_2C4883_FILL0_wght400_GRAD0_opsz24.svg);
+--read-more: url(../images/read_more_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
+--read-more-hover: url(../images/read_more_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
+--send-icon: url(../images/send_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
+--send-icon-hover: url(../images/send_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg);
+--reset-icon: url(../images/restart_alt_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
+--reset-icon-hover: url(../images/restart_alt_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg);
+}
+
+:root[data-mode="dark"] {/*Góra*/
 --nav-bar-color: #05111B;
 --nav-menu-color: rgb(75, 75, 75);
 --text-nav-bar:#EFF2F7;
@@ -97,8 +99,6 @@
 --footer-text-hover: rgb(133, 169, 223);
 --footer-border: #2C4883;
 
---color-a: #0C1D2D;
---color-b: rgb(133, 169, 223);
 --table-sec: #1c2835;
 --border: rgb(156, 155, 155);
 --send: url(../images/send_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
@@ -121,18 +121,18 @@
 --con-public: url(../images/contacts/dark/public_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
 --con-schedule: url(../images/contacts/dark/schedule_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
 
---labs-logo: url(../images/TGLabs_logo_transparent_dark.png);
---about: url(../images/categories/dark/person_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
---gallery: url(../images/categories/dark/image_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
---contacts: url(../images/categories/dark/contacts_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
---labs: url(../images/categories/dark/labs_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
---forms: url(../images/categories/dark/grading_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
---pin: url(../images/location_on_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
-}}
+--settings: url(../images/tune_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
+--settings-hover: url(../images/tune_24dp_85A9DF_FILL0_wght400_GRAD0_opsz24.svg);
+--search: url(../images/search_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
+--search-hover: url(../images/search_24dp_85A9DF_FILL0_wght400_GRAD0_opsz24.svg);
+--read-more: url(../images/read_more_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg);
+--read-more-hover: url(../images/read_more_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
 
-
-
-
+--send-icon: url(../images/send_24dp_05111B_FILL0_wght400_GRAD0_opsz24.svg);
+--send-icon-hover: url(../images/send_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
+--reset-icon: url(../images/restart_alt_24dp_05111B_FILL0_wght400_GRAD0_opsz24.svg);
+--reset-icon-hover: url(../images/restart_alt_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
+}
 
 @view-transition {
     navigation: auto;
@@ -161,3 +161,50 @@ main, .maps, .category, .news {
         translate: 100vw;
     }
 }
+
+/* ===================== SETTINGS PAGE ===================== */
+:root {
+  --bg-opt-2: #F4EFE4;  --bg-opt-3: #E4EEE8;
+  --news-opt-2: #F4EFE4; --news-opt-3: #E4EEE8;
+  --txt-opt-2: #333333; --txt-opt-3: #3b2f1e;
+  --acc-opt-2: #1f6b4f; --acc-opt-2-hover: #4fa37d;
+  --acc-opt-3: #8a2b3a; --acc-opt-3-hover: #d97a8a;
+  --tsc-opt-1: #e9ebee; --tsc-opt-2: #c6c7c9;   
+  --fs: 16px;
+  --ff: "Roboto", system-ui, sans-serif;
+}
+:root[data-mode="dark"] {
+  --bg-opt-2: #1a1710;  --bg-opt-3: #0b1a14;
+  --news-opt-2: #26221a; --news-opt-3: #12261d;
+  --txt-opt-2: #cfd6e0; --txt-opt-3: #e8dcc4;
+  --acc-opt-2: #6fcf9f; --acc-opt-2-hover: #1f6b4f;
+  --acc-opt-3: #ff9aa8; --acc-opt-3-hover: #8a2b3a;
+  --tsc-opt-1: #202a35; --tsc-opt-2: #101820;   
+}
+
+:root[data-bg="2"] { --body-color: var(--bg-opt-2); --news-color: var(--news-opt-2); }
+:root[data-bg="3"] { --body-color: var(--bg-opt-3); --news-color: var(--news-opt-3); }
+
+:root[data-text="2"] { --text-color-1: var(--txt-opt-2); }
+:root[data-text="3"] { --text-color-1: var(--txt-opt-3); }
+
+:root[data-accent="2"] { --text-color-2: var(--acc-opt-2); --text-color-4: var(--acc-opt-2-hover); }
+:root[data-accent="3"] { --text-color-2: var(--acc-opt-3); --text-color-4: var(--acc-opt-3-hover); }
+
+:root[data-size="1"] { --fs: 14px; }
+:root[data-size="3"] { --fs: 18px; }
+:root[data-size="4"] { --fs: 20px; }
+
+:root[data-font="serif"] { --ff: Georgia, "Times New Roman", serif; }
+:root[data-font="mono"]  { --ff: ui-monospace, Consolas, monospace; }
+
+html { font-size: var(--fs); }
+body { font-family: var(--ff); }
+
+:root[data-motion="reduced"]::view-transition-group(page-content),
+:root[data-motion="reduced"]::view-transition-old(page-content),
+:root[data-motion="reduced"]::view-transition-new(page-content) { animation: none; }
+:root[data-motion="reduced"] * { transition: none !important; }
+
+:root[data-second="1"] { --table-sec: var(--tsc-opt-1); }
+:root[data-second="3"] { --table-sec: var(--tsc-opt-2); }

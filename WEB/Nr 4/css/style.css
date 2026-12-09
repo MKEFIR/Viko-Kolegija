@@ -32,7 +32,7 @@ button:before {
 	bottom: -10px; left: -20px;
 }
 
-body{min-height: 100vh; background-color: var(--body-color); color: var(--text-color-1); font-family: "Roboto", sans-serif; overflow-x: unset; accent-color: var(--text-color-2);} 
+body{min-height: 100vh; background-color: var(--body-color); color: var(--text-color-1); overflow-x: unset; accent-color: var(--text-color-2);} 
 /*Podstawowy styl do wszystkiego*/
 body::after{
    position: absolute;
@@ -51,11 +51,17 @@ nav:has(#pod-nav:popover-open) .menu-btn::before { content: "⨉"; }
 #pod-nav:popover-open {background-color: var(--body-color);}
 
 h2, h3, h4 {
-    color: var(--color-b);
+    color: var(--text-color-2);
     font-weight: bolder;
 } h2{font-size: 2rem;}
   h3{font-size: 1.5rem;}
   h4{font-size: 1.1rem;}
+
+@utility bg-icon {
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
 
 @layer components {
   .feedback {
