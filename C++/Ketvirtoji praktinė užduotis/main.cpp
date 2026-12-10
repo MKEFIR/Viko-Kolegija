@@ -38,6 +38,7 @@ int main() {
     showMenu(menu);
     cout<<endl;
     getOrder(order, menu);
+        clearScreen();
             printOrder(order);
             printCheck(order);
 cout <<"\n  Aciu kad naudojates musu paslaugus"<<endl; return 0;
