@@ -118,6 +118,7 @@ background: linear-gradient(to right, var(--body-color) 15px, transparent) 0 0 /
 }
 
 @layer components {
+  .only-dark { display: none; }
 #central {
     display: flex;
     align-items: center;

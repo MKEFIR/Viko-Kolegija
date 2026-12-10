@@ -33,20 +33,7 @@ function Check_Phone () {
     } else if (phone.match(/^\+?\d{8,15}$/)) {
     msg.innerHTML = "";
     }  
-}/*
-function Check_Email () {
-    var msg = document. getElementById('feedback-email');
-    var userEmail = document. getElementById('email');
-    var email = userEmail.value;
-    if (email === "") { 
-    msg.innerHTML= 'Write email address.';
-    const emailPattern = /^\S+@\S+\.\S+$/;
-    } else if (email.match(emailPattern)) {
-    msg.innerHTML = "Write a valid email address.";
-    } else {
-    msg.innerHTML= "";
-    }  
-}*/
+}
 function Check () {
     var msg = document.getElementById('feedback');
     var USER = document.getElementByClass('message');
@@ -65,9 +52,9 @@ function Check_Email () {
     var email = userEmail.value;
     try {
         if (email === "") {throw "Write email address.";}
-        if (email.match(/^[^\s@]+@{2,}[^\s@]+\.[a-zA-Z]{2,3}$/i)) {throw "<span>@</span> can be only one";}
+        if (email.match(/^[^\s@]+@{2,}[^\s@]+\.[a-zA-Z]{2,3}$/i)) {throw "@ can be only one";}
        // if (email.match(/^[^\s@]+@[^\s@]+\.[a-zA-Z]{4,}$/i)) {throw "Write a valid email address.";}
-        if (email.match(/^[^\s@]+@[^\s@]+\.[a-zA-Z]{4,}$/i)) {throw "example@terragroup.<span>Error</span> Should contain 2-3 characters.";}
+        if (email.match(/^[^\s@]+@[^\s@]+\.[a-zA-Z]{4,}$/i)) {throw "example@terragroup.<span>com</span> Should contain 2-3 characters.";}
         if (email.match(/^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,3}$/i)) {throw "";}
     }
     catch (error) {
