@@ -34,7 +34,6 @@ int main() {
     getData(menu);
 
     cout<<"---------------Sveiki atvyko i Restorano---------------\n";
-    again:
     showMenu(menu);
     cout<<endl;
     getOrder(order, menu);
@@ -156,19 +155,19 @@ void clearScreen() {
 }
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 void showOrder(const vector<orderItemCount>& order) {
-    size_t l = 0;
+    size_t l = 0; int i=1;
     for (const orderItemCount& o : order)
         if (o.orderItem.length() > l)
             l = o.orderItem.length();
     if (!order.empty()) {
-        cout<<"Kiekis | Uzsakymas\n";
+        cout<<" Nr. | Kiekis | Uzsakymas\n";
     }
     double total = 0;
     cout << fixed << setprecision(2);
     for (const orderItemCount& o : order){
         double sum = o.orderCount * o.orderPrice;
         total += sum;
-        cout << setw(5)<<o.orderCount<<". | "<< o.orderItem;
+        cout << setw(3)<<++i<<". | " << setw(5)<<o.orderCount<<". | "<< o.orderItem;
         for (int j = 0; j < l-o.orderItem.length(); j++) {cout<<" ";}
         cout << " | " << sum << endl;
     }
