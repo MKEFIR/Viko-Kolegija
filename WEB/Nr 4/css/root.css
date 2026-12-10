@@ -20,7 +20,7 @@
 --news-color: #EFF2F7;
     --news-border-bottom: #0C1D2D;
     --news-border-top: white;
---aside-color: #f0f8ff80;
+--aside-color: #E4E9F1;
 --text-bright-color: #2C4883;
 --text-dark-color: whitesmoke;
 --text-dark-hover: #2C4883;
@@ -168,12 +168,14 @@ main, .maps, .category, .news {
 :root {
   --bg-opt-2: #F4EFE4;  --bg-opt-3: #E4EEE8;  --bg-opt-4: white;
   --news-opt-2: #F4EFE4; --news-opt-3: #E4EEE8; --news-opt-4: whitesmoke;
+  --aside-opt-2: #EDE4D4; --aside-opt-3: #D9E7DF; --aside-opt-4: whitesmoke;
   --tg-logo-opt-2: url(../images/Terra_Group_logo_green.png);
   --tg-logo-opt-3: url(../images/Terra_Group_logo_3.png);
   --txt-opt-2: #333333; --txt-opt-3: #3b2f1e;
   --acc-opt-2: #014122; --acc-opt-2-hover: #4fa37d; --ca-2: #6fcf9f;
   --sh-2-hover: url(../images/search_24dp_014122_FILL0_wght400_GRAD0_opsz24.svg); --st-2-hover: url(../images/tune_24dp_014122_FILL0_wght400_GRAD0_opsz24.svg);
-  --loc-2: url(../images/contacts/location_on_24dp_014122_FILL0_wght400_GRAD0_opsz24.svg);
+  --loc-2: url(../images/contacts/location_on_24dp_014122_FILL0_wght400_GRAD0_opsz24.svg); --sch-2: url(../images/contacts/schedule_24dp_014122_FILL0_wght400_GRAD0_opsz24.svg); --pub-2: url(../images/contacts/public_24dp_014122_FILL0_wght400_GRAD0_opsz24.svg);
+  --dom-2: url(../images/contacts/domain_24dp_014122_FILL0_wght400_GRAD0_opsz24.svg); --mail-2: url(../images/contacts/mail_24dp_014122_FILL0_wght400_GRAD0_opsz24.svg); --hand-2: url(../images/contacts/handshake_24dp_014122_FILL0_wght400_GRAD0_opsz24.svg); --mic-2: url(../images/contacts/mic_24dp_014122_FILL0_wght400_GRAD0_opsz24.svg);
   --acc-opt-3: #8a2b3a; --acc-opt-3-hover: #d97a8a;
   --tsc-opt-1: #e9ebee; --tsc-opt-2: #c6c7c9;   
   --fs: 16px;
@@ -181,26 +183,30 @@ main, .maps, .category, .news {
 }
 :root[data-mode="dark"] {
   --bg-opt-2: #1a1710;  --bg-opt-3: #0b1a14;  --bg-opt-4: black;
-  --news-opt-2: #26221a; --news-opt-3: #12261d; --news-opt-4: rgb(10, 10, 10);
+  --news-opt-2: #26221a; --news-opt-3: #12261d; --news-opt-4: #0a0a0a;
+  --aside-opt-2: #0D0B08; --aside-opt-3: #060E0B; --aside-opt-4: #0A0A0A;
   --tg-logo-opt-2: url(../images/TerraGroup_logo.png);
   --txt-opt-2: #cfd6e0; --txt-opt-3: #e8dcc4;
   --acc-opt-2: #6fcf9f; --acc-opt-2-hover: #014122;
   --sh-2-hover: url(../images/search_24dp_4FA37D_FILL0_wght400_GRAD0_opsz24.svg); --st-2-hover: url(../images/tune_24dp_4FA37D_FILL0_wght400_GRAD0_opsz24.svg);
-  --loc-2: url(../images/contacts/dark/location_on_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
-  
+  --loc-2: url(../images/contacts/dark/location_on_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg); --sch-2: url(../images/contacts/dark/schedule_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg); --pub-2: url(../images/contacts/dark/public_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
+  --dom-2: url(../images/contacts/dark/domain_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg); --mail-2: url(../images/contacts/dark/mail_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg); --hand-2: url(../images/contacts/dark/handshake_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg); --mic-2: url(../images/contacts/dark/mic_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.svg);
   --acc-opt-3: #ff9aa8; --acc-opt-3-hover: #8a2b3a;
   --tsc-opt-1: #202a35; --tsc-opt-2: #101820;   
 }
 
-:root[data-bg="2"] { --body-color: var(--bg-opt-2); --news-color: var(--news-opt-2); }
-:root[data-bg="3"] { --body-color: var(--bg-opt-3); --news-color: var(--news-opt-3); }
-:root[data-bg="4"] { --body-color: var(--bg-opt-4); --news-color: var(--news-opt-4); }
+:root[data-bg="2"] { --body-color: var(--bg-opt-2); --news-color: var(--news-opt-2); --aside-color: var(--aside-opt-2); }
+:root[data-bg="3"] { --body-color: var(--bg-opt-3); --news-color: var(--news-opt-3); --aside-color: var(--aside-opt-3); }
+:root[data-bg="4"] { --body-color: var(--bg-opt-4); --news-color: var(--news-opt-4); --aside-color: var(--aside-opt-4); }
 
 :root[data-text="2"] { --text-color-1: var(--txt-opt-2); }
 :root[data-text="3"] { --text-color-1: var(--txt-opt-3); }
 
 :root[data-accent="2"] { --text-color-2: var(--acc-opt-2); --text-color-4: var(--acc-opt-2-hover); --color-a: var(--ca-2); 
---con-location: var(--loc-2); --settings-hover: var(--st-2-hover); --search-hover: var(--sh-2-hover); --tg-logo: var(--tg-logo-opt-2); }
+--settings-hover: var(--st-2-hover); --search-hover: var(--sh-2-hover); --tg-logo: var(--tg-logo-opt-2);
+ --con-public: var(--pub-2); --con-schedule: var(--sch-2); --con-location: var(--loc-2); 
+--con-domain: var(--dom-2); --con-mail: var(--mail-2); --con-handshake: var(--hand-2); --con-mic: var(--mic-2);
+}
 :root[data-accent="3"] { --text-color-2: var(--acc-opt-3); --text-color-4: var(--acc-opt-3-hover); }
 
 :root[data-size="1"] { --fs: 14px; }
