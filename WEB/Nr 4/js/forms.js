@@ -30,22 +30,14 @@ function Check_Phone () {
     msg.innerHTML = 'Write a phone number.';
     } else if (phone.match(/\D/)) {
     msg.innerHTML = "Can't be letters in phone number.";
-    } else if (phone.match(/^\+?\d{8,15}$/)) {
+    } else if (phone.match(/^(\+370|0)\d{8,15}$/)) {
     msg.innerHTML = "";
-    }  
-}
-function Check () {
-    var msg = document.getElementById('feedback');
-    var USER = document.getElementByClass('message');
-    var user = USER.value;
-    if (user === "" ) { 
-    msg.innerHTML = 'Write a message';
-    } else {
+    } else if (phone.match(/^[^(\+370|0)]\d{8,15}$/)) {
+    msg.innerHTML = "Invalid phone number format (+370/0).";
+    } else if (phone.match(/\+?\d/)) {
     msg.innerHTML = "";
-    }  
+    }
 }
-
-
 function Check_Email () {
     var msg = document. getElementById('feedback-email');
     var userEmail = document. getElementById('email');
@@ -53,16 +45,34 @@ function Check_Email () {
     try {
         if (email === "") {throw "Write email address.";}
         if (email.match(/^[^\s@]+@{2,}[^\s@]+\.[a-zA-Z]{2,3}$/i)) {throw "@ can be only one";}
-       // if (email.match(/^[^\s@]+@[^\s@]+\.[a-zA-Z]{4,}$/i)) {throw "Write a valid email address.";}
-        if (email.match(/^[^\s@]+@[^\s@]+\.[a-zA-Z]{4,}$/i)) {throw "example@terragroup.<span>com</span> Should contain 2-3 characters.";}
-        if (email.match(/^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,3}$/i)) {throw "";}
+        if (email.match(/^[^\s@]+@[a-zA-Z]+\.[a-zA-Z]{4,}$/i)) {throw "example@terragroup.<span>...</span> Should contain 2-3 characters.";}
+        if (email.match(/^[^\s@]+@\d+\.[a-zA-Z]{2,3}$/i)) {throw "example@<span>.......</span>.com Should contain only leters.";}
+        if (email.match(/^[^\s@]+@[a-zA-Z]+\.[a-zA-Z]{2,3}$/i)) {throw "";}
     }
     catch (error) {
     msg.innerHTML = error; 
     }
-
 }
-
+function Check_Subject () {
+    var msg = document.getElementById('feedback-subject');
+    var suject = document.getElementById('subject');
+    var user = suject.value;
+    if (user === "" ) { 
+    msg.innerHTML = 'Write a subject';
+    } else {
+    msg.innerHTML = "";
+    }  
+}
+function Check_Message () {
+    var msg = document.getElementById('feedback-message');
+    var message = document.getElementById('message');
+    var user = message.value;
+    if (user === "" ) { 
+    msg.innerHTML = 'Write a message';
+    } else {
+    msg.innerHTML = "";
+    }  
+}
 
 var elname = document.getElementById('first-name');
 elname.onblur = Check_Name;
@@ -72,3 +82,7 @@ var elphone = document.getElementById('phone');
 elphone.onblur = Check_Phone;
 var elemail = document.getElementById('email');
 elemail.onblur = Check_Email;
+var elesub = document.getElementById('subject');
+elesub.onblur = Check_Subject;
+var elemsg = document.getElementById('message');
+elemsg.onblur = Check_Message;
