@@ -1,12 +1,4 @@
-:root {/*Góra*/
---nav-bar-color: #EFF2F7;
---nav-menu-color: whitesmoke;
---text-nav-bar: #2C4883;
---nav-bar-hover:  #85a9df;
---text-active: #85a9df;
---color-active: rgb(228, 228, 228);
---nav-shadov: rgba(0, 0, 0, 0.1); 
-    
+:root { 
     --text-color-1: black;
     --text-color-2: #2C4883;
     --text-color-3: #2C4883;
@@ -18,19 +10,15 @@
     --shadow: rgba(0,0,0,.2);
 --body-color: #EFF2F7;
 --news-color: #EFF2F7;
-    --news-border-bottom: #0C1D2D;
-    --news-border-top: white;
+
 --aside-color: #E4E9F1;
---text-bright-color: #2C4883;
---text-dark-color: whitesmoke;
---text-dark-hover: #2C4883;
 --color-forms: #e5e7eb;
 --text-forms: #8d949f;
-/*Dól*/
+
 --footer-color: #0C1D2D;
 --footer-text: #f5f5f5;
 --footer-text-hover: #85a9df;
---footer-border: #2C4883;
+--footer-quete: #5576bd;
 
 --table-sec: #dee0e3;
 --border: white;
@@ -66,15 +54,7 @@
 --reset-icon-hover: url(../images/restart_alt_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg);
 }
 
-:root[data-mode="dark"] {/*Góra*/
---nav-bar-color: #05111B;
---nav-menu-color: rgb(75, 75, 75);
---text-nav-bar:#EFF2F7;
---nav-bar-hover: #2C4883;
---text-active: #2C4883;
---color-active: rgb(56, 56, 56);
---nav-shadov: rgba(255, 255, 255, 0.2);
-
+:root[data-mode="dark"] {
     --text-color-1: white;
     --text-color-2: #85a9df;
     --text-color-3: white;
@@ -86,20 +66,10 @@
     --shadow: rgba(255,255,255,.2);
 --body-color: #05111B;
 --news-color: #0C1D2D;
-    --news-border-bottom: #1a2d57;
-    --news-border-top: #2C4883;
+
 --aside-color: #18263333;
---text-bright-color: whitesmoke;
---text-dark-color: black;
---text-dark-hover: #2C4883;
 --color-forms: #2e3d4b33;
 --text-forms: #8d949f;
-
-/*Dól*/
---footer-color: #0C1D2D;
---footer-text: whitesmoke;
---footer-text-hover: rgb(133, 169, 223);
---footer-border: #2C4883;
 
 --table-sec: #1c2835;
 --border: rgb(156, 155, 155);
@@ -169,6 +139,8 @@ main, .maps, .category, .news {
   --bg-opt-2: #F4EFE4;  --bg-opt-3: #E4EEE8;  --bg-opt-4: white;
   --news-opt-2: #F4EFE4; --news-opt-3: #E4EEE8; --news-opt-4: whitesmoke;
   --aside-opt-2: #EDE4D4; --aside-opt-3: #D9E7DF; --aside-opt-4: whitesmoke;
+  --footer-opt-2: #48391E; --footer-opt-3: #273F31;
+  --footer-quete-2: #9E7E42; --footer-quete-3: #558B6C;
   --tg-logo-opt-2: url(../images/Terra_Group_logo_green.png);
   --tg-logo-opt-3: url(../images/Terra_Group_logo_3.png);
   --txt-opt-2: #333333; --txt-opt-3: #3b2f1e;
@@ -184,7 +156,7 @@ main, .maps, .category, .news {
 :root[data-mode="dark"] {
   --bg-opt-2: #1a1710;  --bg-opt-3: #0b1a14;  --bg-opt-4: black;
   --news-opt-2: #26221a; --news-opt-3: #12261d; --news-opt-4: #0a0a0a;
-  --aside-opt-2: #0D0B08; --aside-opt-3: #060E0B; --aside-opt-4: #0A0A0A;
+  --aside-opt-2: #0D0B08; --aside-opt-3: #060E0B; --aside-opt-4: #0A0A0A; /*--aside-opt: oklch(from(--body-color) calc(l * 1.9) calc(c * 1.2) h);*/
   --tg-logo-opt-2: url(../images/TerraGroup_logo.png);
   --txt-opt-2: #cfd6e0; --txt-opt-3: #e8dcc4;
   --acc-opt-2: #6fcf9f; --acc-opt-2-hover: #014122;
@@ -195,8 +167,8 @@ main, .maps, .category, .news {
   --tsc-opt-1: #202a35; --tsc-opt-2: #101820;   
 }
 
-:root[data-bg="2"] { --body-color: var(--bg-opt-2); --news-color: var(--news-opt-2); --aside-color: var(--aside-opt-2); }
-:root[data-bg="3"] { --body-color: var(--bg-opt-3); --news-color: var(--news-opt-3); --aside-color: var(--aside-opt-3); }
+:root[data-bg="2"] { --body-color: var(--bg-opt-2); --news-color: var(--news-opt-2); --aside-color: var(--aside-opt-2); --footer-color: var(--footer-opt-2); --footer-quete: var(--footer-quete-2); }
+:root[data-bg="3"] { --body-color: var(--bg-opt-3); --news-color: var(--news-opt-3); --aside-color: var(--aside-opt-3); --footer-color: var(--footer-opt-3); --footer-quete: var(--footer-quete-3); }
 :root[data-bg="4"] { --body-color: var(--bg-opt-4); --news-color: var(--news-opt-4); --aside-color: var(--aside-opt-4); }
 
 :root[data-text="2"] { --text-color-1: var(--txt-opt-2); }

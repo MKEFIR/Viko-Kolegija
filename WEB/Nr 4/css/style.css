@@ -1,6 +1,6 @@
 @import "tailwindcss"; @import "root.css";
 
-@layer base {
+@layer bFe {
   html {
     @apply scroll-smooth;
   }
@@ -119,6 +119,7 @@ background: linear-gradient(to right, var(--body-color) 15px, transparent) 0 0 /
 
 @layer components {
   .only-dark { display: none; }
+  #footer-quete {color: var(--footer-quete);}
 #central {
     display: flex;
     align-items: center;
