@@ -40,6 +40,29 @@ void clearScreen();
 void showOrder(const orderItemCount* order, int orderSize);
 void printCheck (const orderItemCount* order, int orderSize);
 
+void addItem(orderItemCount*& order, int& orderSize, const orderItemCount& item) {
+    orderItemCount* bigger = new orderItemCount[orderSize + 1];
+    for (int k = 0; k < orderSize; k++)
+        bigger[k] = order[k];
+    bigger[orderSize] = item;
+
+    delete[] order;
+    order = bigger;
+    orderSize++;
+}
+
+void removeItem(orderItemCount*& order, int& orderSize, int pos) {
+    orderItemCount* smaller = new orderItemCount[orderSize - 1];
+    int j = 0;
+    for (int k = 0; k < orderSize; k++)
+        if (k != pos)
+            smaller[j++] = order[k];
+
+    delete[] order;
+    order = smaller;
+    orderSize--;
+}
+
 int main() {
     int meniu; int i=0;
     menuItemType* menu = nullptr;
@@ -109,7 +132,7 @@ int i=0;
          for (int j = 0; j < l-menu[k].getName().length(); j++) {cout<<" ";}
         cout<< " | " << menu[k].getPrice() << endl;
     }
-}/*
+}
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 void getOrder(orderItemCount*& order, int& orderSize, const menuItemType* menu, int menuSize) {
     int choice, m, n;
@@ -138,36 +161,29 @@ void getOrder(orderItemCount*& order, int& orderSize, const menuItemType* menu, 
             const menuItemType& chosen = menu[choice - 1];
 
             bool found = false;
-            for (orderItemCount& o : order) {
-                if (o.orderItem == chosen.menuItem) {
-                    o.orderCount += n;
+            for (int k = 0; k < orderSize; k++) {
+                if (order[k].getName() == menu[choice - 1].getName()) {
+                    order[k].addCount(n);
                     found = true;
                     break;
                 }
             }
             if (!found)
-                order.push_back({n, chosen.menuItem, chosen.menuPrice});
+                addItem(order, orderSize, orderItemCount(n, menu[choice - 1].getName(), menu[choice - 1].getPrice()));
 
         }
         if (m == 2) {
-            if (!order.empty()) {
-                size_t l = 0;
-                for (const orderItemCount& o : order)
-                    if (o.orderItem.length() > l)
-                        l = o.orderItem.length();
+            if (orderSize > 0) {
+                showOrder(order, orderSize);
 
-                double total = 0;
-                cout << fixed << setprecision(2);
-                for (const orderItemCount& o : order){
-                    double sum = o.orderCount * o.orderPrice;
-                    total += sum;
-                    cout << setw(3)<<o.orderCount<<". | "<< o.orderItem;
-                    for (int j = 0; j < l-o.orderItem.length(); j++) {cout<<" ";}
-                    cout << " | " << sum << endl;
-                }
-                cout << "\n1 - "<<(int)order.size()<<" pasalinti\n";
+                removeItem(order, orderSize, choice - 1);
+
+
+
+
+                cout << "\n1 - "<<orderSize<<" pasalinti\n";
                 cin >> choice;
-                if (choice < 1 || choice > (int)order.size()) {
+                if (choice < 1 || choice > orderSize) {
                     cout << "Blogas pasirinkimas\n";
                     continue;
                 }
@@ -176,14 +192,14 @@ void getOrder(orderItemCount*& order, int& orderSize, const menuItemType* menu, 
             }else {cout<<"Uzsakymas yra tuscias\n";}
         }
         clearScreen();
-        showMenu(menu);
+        showMenu(menu, menuSize);
         cout<<endl;
     }
 }
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 void clearScreen() {
     cout << string(50, '\n');
-}*/
+}
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 void showOrder(const orderItemCount* order, int orderSize) {
 size_t l = 0;
@@ -192,28 +208,16 @@ int i=0;
         if (order[k].getName().length() > l)
             l = order[k].getName().length();
     }
-    if (!order.empty()) {
+    if (orderSize > 0) {
         cout<<" Nr. | Kiekis | Uzsakymas\n";
     }
-    double total = 0;
     cout << fixed << setprecision(2);
     for (int k = 0; k < orderSize; k++) {
-        double sum = o.orderCount * o.orderPrice;
-        total += sum;
-        cout << setw(3) << k + 1 << ". | " << order[k].getName() << order[k].getName();
+        cout << setw(3) << k + 1 << ". | " << setw(5)<<order[k].getCount()<< ". | "<< order[k].getName();
         for (int j = 0; j < l-order[k].getName().length(); j++) {cout<<" ";}
         cout << " | " << order[k].getSum() << endl;
     }
 
-    double total = 0;
-    cout << fixed << setprecision(2);
-    for (const orderItemCount& o : order){
-        double sum = o.orderCount * o.orderPrice;
-        total += sum;
-        cout << setw(3)<<++i<<". | " << setw(5)<<o.orderCount<<". | "<< o.orderItem;
-        for (int j = 0; j < l-o.orderItem.length(); j++) {cout<<" ";}
-        cout << " | " << sum << endl;
-    }
 }/*
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 void printCheck (const orderItemCount* order, int orderSize){
@@ -225,8 +229,7 @@ size_t l = 0;
     double total = 0;
     cout << fixed << setprecision(2);
     for (const orderItemCount& o : order){
-        double sum = o.orderCount * o.orderPrice;
-        total += sum;
+        total += order[k].getSum();
         cout << setw(3)<<o.orderCount<<". | "<< o.orderItem;
         for (int j = 0; j < l-o.orderItem.length(); j++) {cout<<" ";}
         cout << " | " << sum << endl;
