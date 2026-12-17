@@ -1,6 +1,6 @@
 @import "tailwindcss"; @import "root.css";
 
-@layer bFe {
+@layer base {
   html {
     @apply scroll-smooth;
   }
