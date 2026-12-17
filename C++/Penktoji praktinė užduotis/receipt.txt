@@ -1,5 +1,7 @@
-  1. | Keksiukas su vysnia | 1.10
+ Nr.  Kiekis   Uzsakymas
+  1. |     1. | Arbata                | 0.85
+  2. |     1. | Kiausiniene           | 1.60
 
-  Tarpine suma               0.91 EUR
-  Mokesciai (21%)            0.19 EUR
-  Galutine suma              1.10 EUR
+  Tarpine suma                 2.02 EUR
+  Mokesciai (21%)              0.43 EUR
+  Galutine suma                2.45 EUR

@@ -78,9 +78,9 @@ int main() {
     cout<<"---------------Sveiki atvyko i Restorano---------------\n";
     showMenu(menu, menuSize);
     cout<<endl;
-   // getOrder(order, orderSize, menu, menuSize);
-  //      clearScreen();
-   //         printCheck(order, orderSize);
+    getOrder(order, orderSize, menu, menuSize);
+        clearScreen();
+            printCheck(order, orderSize);
 cout <<"\n  Aciu kad naudojates musu paslaugus"<<endl;
     delete[] menu;
     delete[] order;
@@ -136,13 +136,14 @@ int i=0;
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 void getOrder(orderItemCount*& order, int& orderSize, const menuItemType* menu, int menuSize) {
     int choice, m, n;
-    while (true) {
+    while (true) { again:
         showOrder(order, orderSize);
         cout<<endl;
         cout << "\n1 - Uzsakyti";
         cout << "\n2 - Pasalinti";
         cout << "\n0 - Baigti\n";
         cin >> m;
+    if (m >= 0 && m <= 3) {
         if (m == 0) break;
         if (m == 1) {
             cout << "\n1 - "<<menuSize<<" uzsakyti\n";
@@ -175,22 +176,15 @@ void getOrder(orderItemCount*& order, int& orderSize, const menuItemType* menu, 
         if (m == 2) {
             if (orderSize > 0) {
                 showOrder(order, orderSize);
-
-                removeItem(order, orderSize, choice - 1);
-
-
-
-
                 cout << "\n1 - "<<orderSize<<" pasalinti\n";
                 cin >> choice;
                 if (choice < 1 || choice > orderSize) {
                     cout << "Blogas pasirinkimas\n";
                     continue;
                 }
-                order.erase(order.begin() + choice -1);
-                cout<<"\nPasalintas\n";
-            }else {cout<<"Uzsakymas yra tuscias\n";}
-        }
+                removeItem(order, orderSize, choice - 1);
+            } else {cout<<"Uzsakymas yra tuscias\n";}
+        } }else {goto again;}
         clearScreen();
         showMenu(menu, menuSize);
         cout<<endl;
@@ -207,9 +201,9 @@ int i=0;
     for (int k = 0; k < orderSize; k++) {
         if (order[k].getName().length() > l)
             l = order[k].getName().length();
-    }
+    }if (l<21) {l=21;}
     if (orderSize > 0) {
-        cout<<" Nr. | Kiekis | Uzsakymas\n";
+        cout<<" Nr.  Kiekis   Uzsakymas\n";
     }
     cout << fixed << setprecision(2);
     for (int k = 0; k < orderSize; k++) {
@@ -218,21 +212,29 @@ int i=0;
         cout << " | " << order[k].getSum() << endl;
     }
 
-}/*
+}
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 void printCheck (const orderItemCount* order, int orderSize){
 size_t l = 0;
-    for (const orderItemCount& o : order)
-        if (o.orderItem.length() > l)
-            l = o.orderItem.length();
+int i=0;
+    for (int k = 0; k < orderSize; k++) {
+        if (order[k].getName().length() > l)
+            l = order[k].getName().length();
+    }if (l<21) {l=21;}
+    if (orderSize > 0) {
+        cout<<" Nr.  Kiekis   Uzsakymas\n";
+    }
+    cout << fixed << setprecision(2);
+    for (int k = 0; k < orderSize; k++) {
+        cout << setw(3) << k + 1 << ". | " << setw(5)<<order[k].getCount()<< ". | "<< order[k].getName();
+        for (int j = 0; j < l-order[k].getName().length(); j++) {cout<<" ";}
+        cout << " | " << order[k].getSum() << endl;
+    }
 
     double total = 0;
     cout << fixed << setprecision(2);
-    for (const orderItemCount& o : order){
+    for (int k = 0; k < orderSize; k++) {
         total += order[k].getSum();
-        cout << setw(3)<<o.orderCount<<". | "<< o.orderItem;
-        for (int j = 0; j < l-o.orderItem.length(); j++) {cout<<" ";}
-        cout << " | " << sum << endl;
     }
     double subtotal = total / 1.21;
     double pvm = total - subtotal;
@@ -249,21 +251,19 @@ perror("Reason");
 return;
 }
 
-    double total = 0;
-    fout << fixed << setprecision(2);
-    for (const orderItemCount& o : order){
-        double sum = o.orderCount * o.orderPrice;
-        total += sum;
-        fout << setw(3)<<o.orderCount<<". | "<< o.orderItem;
-        for (int j = 0; j < l-o.orderItem.length(); j++) {fout<<" ";}
-        fout << " | " << sum << endl;
+    if (orderSize > 0) {
+        fout<<" Nr.  Kiekis   Uzsakymas\n";
     }
-    double subtotal = total / 1.21;
-    double pvm = total - subtotal;
+    fout << fixed << setprecision(2);
+    for (int k = 0; k < orderSize; k++) {
+        fout << setw(3) << k + 1 << ". | " << setw(5)<<order[k].getCount()<< ". | "<< order[k].getName();
+        for (int j = 0; j < l-order[k].getName().length(); j++) {fout<<" ";}
+        fout << " | " << order[k].getSum() << endl;
+    }
     fout << endl;
     fout << left << setw(l + 10) << "  Tarpine suma"    << right << subtotal << " EUR" << endl;
     fout << left << setw(l + 10) << "  Mokesciai (21%)" << right << pvm      << " EUR" << endl;
     fout << left << setw(l + 10) << "  Galutine suma"   << right << total    << " EUR" << endl;
 
 cout << "Failas issaugotas i receipt.txt\n";
-}*/
+}
